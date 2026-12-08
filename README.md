@@ -81,6 +81,7 @@ Finished copy goes into the client's one Copy Assets doc, as a new tab per asset
 |---|---|
 | House rules, length limits, formats, frameworks | [`rules.md`](plugins/growthify-copy-agent/skills/rulebook/references/rules.md) |
 | Banned AI words, dashes and patterns | [`ai-tells.md`](plugins/growthify-copy-agent/skills/rulebook/references/ai-tells.md) |
+| Headlines and the first fold of landing pages | [`headlines.md`](plugins/growthify-copy-agent/skills/rulebook/references/headlines.md) |
 | Compliance for every client | [`compliance-general.md`](plugins/growthify-copy-agent/skills/rulebook/references/compliance-general.md) |
 | Medical / health compliance | [`compliance-medical.md`](plugins/growthify-copy-agent/skills/rulebook/references/compliance-medical.md) |
 | Hindi / Hinglish style | [`hinglish-style.md`](plugins/growthify-copy-agent/skills/rulebook/references/hinglish-style.md) |
