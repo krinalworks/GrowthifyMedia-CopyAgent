@@ -6,7 +6,7 @@ description: >
   "LP copy", "registration page", "sales page", "monthly LP", "new LP version", "rewrite the LP",
   or "headline options" for a Growthify client.
 metadata:
-  version: "0.3.1"
+  version: "0.3.2"
 ---
 
 # Landing Page Copy
@@ -40,9 +40,9 @@ Pick the format that fits the funnel and the audience's awareness level, and nam
 8. **What's included** (offer stack, Hormozi: raise dream outcome and likelihood, cut time and effort)
 9. **Who it's for / not for**
 10. **Proof**: `[CLIENT INPUT]` slots plus a compliance note; learning-outcome testimonials only for finance/medical
-11. **Meet your host**: Epiphany-Bridge story from the profile (Q10), plus a credential row (claims table only)
+11. **Meet your host**: Epiphany-Bridge story from the profile (section 5), plus a credential row (claims table only)
 12. **About the price**: say plainly why it's low, and that there's an offer at the end (if true)
-13. **FAQ**: 8 to 13 real objections (Research Draft list 8 + Q25), with honest answers; unknown policies become `[INFORMATION REQUIRED]`
+13. **FAQ**: 8 to 13 real objections (Research Draft list 8 + the profile's hesitations), with honest answers; unknown policies become `[INFORMATION REQUIRED]`
 14. **Final CTA**
 15. **Disclaimer**: niche disclaimer plus the Meta non-affiliation line
 16. **Headline test bank**: 5 headlines, each with its angle and a one-line prediction, plus a recommended first A/B test

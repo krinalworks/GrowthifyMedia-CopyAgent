@@ -1,4 +1,4 @@
-# Growthify Media rulebook (v0.3.1)
+# Growthify Media rulebook (v0.3.2)
 
 The rulebook for every Growthify asset. It was built from Growthify's approved client work, its onboarding form, its research template, its finance compliance handover and the team's direct answers. Follow it exactly.
 
@@ -152,9 +152,9 @@ Principles only. Never copy anyone's wording.
 
 ### Brunson
 - **Hook, Story, Offer** for every ad and script.
-- **Epiphany Bridge** for the founder story (from onboarding Q10 only).
+- **Epiphany Bridge** for the founder story (from the client's own story in the profile only).
 - **Perfect Webinar logic:** one big idea, then break 3 false beliefs (the method, themselves, outside obstacles), then the offer.
-- **Value Ladder** = onboarding Q7 to Q9.
+- **Value Ladder** = free resource → entry offer → main program (profile section 2).
 - **Soap Opera Sequence** as a model for post-registration emails and WhatsApp.
 
 ### Hormozi

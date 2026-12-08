@@ -6,7 +6,7 @@ description: >
   asks for "static ads", "image ad copy", "ad concepts", "30 ads", "ad headlines", "creative copy",
   or "Meta ad copy" for a Growthify client.
 metadata:
-  version: "0.3.1"
+  version: "0.3.2"
 ---
 
 # Static Image Ad Concepts
@@ -20,7 +20,7 @@ Before writing a single headline, plan the batch as a table: # · persona · awa
 - At least 3 personas, at least 3 awareness levels and at least 8 different angles. No angle more than 4 times.
 - Angle menu: pain · relatable moment · myth-bust · curiosity · mechanism · objection · identity · authority · price/offer · cost of inaction · before/after · question-led · direct offer · desire · comparison · counter-intuitive · founder story.
 - No two concepts share the same hook *idea*, even if worded differently.
-- Pull hooks from the Research Draft lists (pains, searches, alternatives, objections) and from client misconceptions (Q11).
+- Pull hooks from the Research Draft lists (pains, searches, alternatives, objections) and from client misconceptions and the audience's own phrases (profile sections 3 and 5).
 
 ## Per-ad format (copy = only the text inside the image)
 ```

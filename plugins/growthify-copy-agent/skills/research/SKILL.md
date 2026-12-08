@@ -6,7 +6,7 @@ description: >
   "research draft", "audience research", "find pains and desires", "competitor ads", "what are people
   searching", or before a funnel pack when no Research Draft exists.
 metadata:
-  version: "0.3.1"
+  version: "0.3.2"
 ---
 
 # Research → Research Draft
@@ -22,7 +22,7 @@ Work through these sources. Record findings in a scratch file as you go: exact p
 4. **Search demand check** (the team's manual method, done systematically): run 15 to 25 seed searches covering problem words, solution words, "how to / why / best / course / vs" and Hindi/Hinglish variants. Note what Google *suggests* (people search this) and what it *doesn't* (little demand, or people use other words). Search Console is not used; clients don't give access.
 5. **Meta Ad Library**: if a browser tool is available, open facebook.com/ads/library (country: India, all ads) and search each competitor from the profile plus 2 to 3 niche keywords. For each relevant advertiser note: hooks, angles, offer and price, format, and how long each ad has been running. **Ads running 30+ days are likely winners.** If no browser is available, ask the user once to paste 5 to 10 competitor ad screenshots or Ad Library links, and continue with the rest of the research meanwhile. If nothing comes, say so in the internal notes. Never invent competitor ads.
 6. **YouTube**: search niche videos and read top comments for language and objections.
-7. **Onboarding form answers**: Q2, Q4, Q11, Q13, Q16, Q25, Q26.
+7. **Onboarding form answers**: ideal client, problems, wants and fears, already tried, phrases they repeat, hesitations, misconceptions, key ideas (profile sections 3 and 5).
 
 Stop gathering when new sources stop adding new pains, desires or phrases.
 

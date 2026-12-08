@@ -6,7 +6,7 @@ description: >
   Meta or Google ad text, video/VSL scripts, retargeting scripts, emails, WhatsApp messages, headlines,
   research drafts. Also triggers on "Growthify", "house rules", "client copy", "funnel pack".
 metadata:
-  version: "0.3.1"
+  version: "0.3.2"
 ---
 
 # Growthify rulebook: operating protocol

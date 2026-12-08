@@ -6,7 +6,7 @@ description: >
   "onboard client", "set up <client>", "create client profile", "add a client", shares an onboarding
   form link, or when any other Growthify skill finds no Agent Profile for the client.
 metadata:
-  version: "0.3.1"
+  version: "0.3.2"
 ---
 
 # New Client → Agent Profile
@@ -16,21 +16,17 @@ Load the `rulebook` skill first (rules.md, compliance routing in §3, formatting
 ## Goal
 Produce one Google Doc, `<Client Name> | Agent Profile`, following `references/client-profile-template.md` exactly. Every other skill reads it. It is the client's memory.
 
-## Step 1: Collect all inputs in one go
-Ask the user once, in a single message, for whatever is missing from this list:
-1. Onboarding form link (Google Doc / docx in Drive).
-2. Link to the client's Copy Assets master doc.
-3. Funnel type, Level 0 offer details (date pattern, time, platform, days, duration per day, price).
-4. Recording/replay? Live Q&A? Refund policy? Bonuses? What's pitched on the final day?
-5. Language (English / Hindi / Hinglish).
-6. For finance clients: SEBI-registered (with Reg. No.) or not?
-7. 3 to 5 competitors or creators the audience follows.
-8. Anything from the onboarding call that isn't in the form.
+## Step 1: Read first, then ask only for gaps
+The client form is `references/onboarding-form.md` (v2, 33 questions; the Google Doc version is what clients receive). It already asks everything below, so first read the form, then ask the user once, in a single message, only for what is still missing or blank:
+1. Onboarding form link (Google Doc / docx in Drive) and the client's Copy Assets master doc link.
+2. Anything from the sales or onboarding call that isn't in the form.
+3. Any ★ question left blank, especially Q6 recording / Q&A / bonuses, Q7 refund policy, Q23 to Q24 compliance, Q4 language.
+Never ask the user a question the form already answers.
 
 If the user doesn't know an answer, record it as `UNKNOWN`. Don't block on it; it becomes `[INFORMATION REQUIRED]` in copy.
 
 ## Step 2: Read the onboarding form
-Read the whole form (Drive `read_file_content`; if that returns little, use `get_file_metadata` with maximum snippet verbosity). Map every answer into the template using the Q-numbers noted in each field.
+Read the whole form (Drive `read_file_content`; if that returns little, use `get_file_metadata` with maximum snippet verbosity). Map every answer into the template using the Q-numbers noted in each field. Older clients may have the old 38-question form: map those answers by meaning, not by number.
 
 ## Step 3: Classify every claim
 List every credential, number, result, testimonial and story in the Claims & Proof table:

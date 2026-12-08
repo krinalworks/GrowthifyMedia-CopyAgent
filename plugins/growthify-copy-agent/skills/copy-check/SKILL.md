@@ -7,7 +7,7 @@ description: >
   user says "check this copy", "review this", "is this compliant", "QC", "grade this", "will Meta reject
   this", "does this sound AI" or "proofread".
 metadata:
-  version: "0.3.1"
+  version: "0.3.2"
 ---
 
 # Copy Check

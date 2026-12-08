@@ -6,7 +6,7 @@ description: >
   This skill should be used when the user says "weekly ads", "this week's ads", "weekly headlines",
   "weekly scripts", "new ad batch", "refresh creatives" or "ads for <client> this week".
 metadata:
-  version: "0.3.1"
+  version: "0.3.2"
 ---
 
 # Weekly Ad Batch

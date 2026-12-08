@@ -23,6 +23,10 @@ It researches, writes and checks funnel copy for our clients (landing pages, Met
 
 ---
 
+## Client onboarding form
+
+Send new clients the **Growthify Media | Client Onboarding Form v2** Google Doc (make a copy per client). It has 33 questions, each asked once, and maps one-to-one to the Agent Profile, so the agent asks the team only for what the client left blank. Its text lives in `plugins/growthify-copy-agent/skills/new-client/references/onboarding-form.md`. If you change a question, change it in both places.
+
 ## Setup (once per person)
 
 1. **Get access to this repo.** Ask the owner to add you as a collaborator (it's private).
@@ -100,4 +104,4 @@ plugins/growthify-copy-agent/
   agents/copy-checker.md               ← independent reviewer for big batches
 ```
 
-**Version:** 0.3.1 · Ready for pilot. Delivery to Google Docs (new tab + formatting, or new formatted doc) verified with live tests.
+**Version:** 0.3.2 · Ready for pilot. Delivery to Google Docs (new tab + formatting, or new formatted doc) verified with live tests.

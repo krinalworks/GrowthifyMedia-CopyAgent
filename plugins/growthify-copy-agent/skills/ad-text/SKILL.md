@@ -6,7 +6,7 @@ description: >
   when the user asks for "primary text", "ad captions", "Meta ad text", "Facebook ad copy", "ad copy to go
   with the creatives", "Google Ads copy", "search ads", "RSA headlines" or "Google ad headlines".
 metadata:
-  version: "0.3.1"
+  version: "0.3.2"
 ---
 
 # Meta Ad Text and Google Ads Copy
