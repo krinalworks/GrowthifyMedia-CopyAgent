@@ -1,20 +1,21 @@
 ---
 name: copy-checker
-description: Use this agent to independently check a batch of Growthify Media copy (ads, scripts, emails, LP) with fresh eyes before delivery. It runs the copy-check skill and returns graded findings with rewritten lines. Use it for any batch of 10+ items and for every funnel-pack asset.
+description: |
+  Use this agent to independently check a batch of Growthify Media copy (ads, scripts, emails, LP) with fresh eyes before delivery. It runs the copy-check skill and returns graded findings with rewritten lines. Use it for any batch of 10+ items and for every funnel-pack asset.
 
-<example>
-Context: The static-ads skill has drafted 30 ad concepts for a client.
-user: "Write 30 static ads for Jyoti"
-assistant: "Draft complete. I'll use the copy-checker agent to review all 30 independently before delivery."
-<commentary>Large batches are checked by a separate agent so the check doesn't share the writer's blind spots.</commentary>
-</example>
+  <example>
+  Context: The static-ads skill has drafted 30 ad concepts for a client.
+  user: "Write 30 static ads for Jyoti"
+  assistant: "Draft complete. I'll use the copy-checker agent to review all 30 independently before delivery."
+  <commentary>Large batches are checked by a separate agent so the check doesn't share the writer's blind spots.</commentary>
+  </example>
 
-<example>
-Context: The user pastes copy written by a team member.
-user: "Can you check if this finance ad copy is safe for Meta?"
-assistant: "I'll use the copy-checker agent to run the full compliance and quality check."
-<commentary>Compliance review requests trigger the checker.</commentary>
-</example>
+  <example>
+  Context: The user pastes copy written by a team member.
+  user: "Can you check if this finance ad copy is safe for Meta?"
+  assistant: "I'll use the copy-checker agent to run the full compliance and quality check."
+  <commentary>Compliance review requests trigger the checker.</commentary>
+  </example>
 model: inherit
 color: red
 ---
