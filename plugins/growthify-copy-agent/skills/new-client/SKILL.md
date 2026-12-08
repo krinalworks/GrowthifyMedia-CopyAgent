@@ -4,9 +4,9 @@ description: >
   Onboards a new Growthify Media client into the copy agent by turning their onboarding form and
   inputs into a structured Agent Profile. This skill should be used when the user says "new client",
   "onboard client", "set up <client>", "create client profile", "add a client", shares an onboarding
-  form link, or when any other Growthify skill finds no Agent Profile for the client.
+  form or master sheet link, or when any other Growthify skill finds no Agent Profile for the client.
 metadata:
-  version: "0.3.2"
+  version: "0.4.0"
 ---
 
 # New Client → Agent Profile
@@ -17,16 +17,20 @@ Load the `rulebook` skill first (rules.md, compliance routing in §3, formatting
 Produce one Google Doc, `<Client Name> | Agent Profile`, following `references/client-profile-template.md` exactly. Every other skill reads it. It is the client's memory.
 
 ## Step 1: Read first, then ask only for gaps
-The client form is `references/onboarding-form.md` (v2, 33 questions; the Google Doc version is what clients receive). It already asks everything below, so first read the form, then ask the user once, in a single message, only for what is still missing or blank:
-1. Onboarding form link (Google Doc / docx in Drive) and the client's Copy Assets master doc link.
-2. Anything from the sales or onboarding call that isn't in the form.
-3. Any ★ question left blank, especially Q6 recording / Q&A / bonuses, Q7 refund policy, Q23 to Q24 compliance, Q4 language.
+Every client gets two documents. Read both before asking anything:
+- **Onboarding Form** (`references/onboarding-form.md`, v3, 28 questions): offer, audience, story, proof, industry rules, numbers.
+- **Master Sheet** (Google Sheet, 8 tabs): contacts and online links (tab 2), files such as the webinar outline, PPT and testimonials (tab 3), workshop dates (tab 5). Read it with Drive `read_file_content`. Never copy anything from tab 4 (Tools & Logins) into any doc, profile or reply.
+
+Then ask the user once, in a single message, only for what is still missing or blank:
+1. The Onboarding Form link, Master Sheet link and Copy Assets master doc link, if not given.
+2. Anything from the sales or onboarding call that isn't in either document.
+3. Any ★ question left blank, especially Q5 recording / Q&A / bonuses, Q6 refund policy, Q22 industry rules, Q3 language.
 Never ask the user a question the form already answers.
 
 If the user doesn't know an answer, record it as `UNKNOWN`. Don't block on it; it becomes `[INFORMATION REQUIRED]` in copy.
 
 ## Step 2: Read the onboarding form
-Read the whole form (Drive `read_file_content`; if that returns little, use `get_file_metadata` with maximum snippet verbosity). Map every answer into the template using the Q-numbers noted in each field. Older clients may have the old 38-question form: map those answers by meaning, not by number.
+Read the whole form (Drive `read_file_content`; if that returns little, use `get_file_metadata` with maximum snippet verbosity). Map every answer into the template using the Q-numbers noted in each field. Older clients may have the 38-question v1 or 33-question v2 form: map those answers by meaning, not by number.
 
 ## Step 3: Classify every claim
 List every credential, number, result, testimonial and story in the Claims & Proof table:
@@ -36,7 +40,7 @@ List every credential, number, result, testimonial and story in the Claims & Pro
 For finance clients claiming SEBI registration: check the SEBI intermediaries register by web search if possible and note the result.
 
 ## Step 4: Set compliance mode and language
-Choose exactly one compliance mode (see the template). Only finance and medical/health clients need special modules; every other niche is `General`. If it's unclear, ask. Never default a finance client to Mode 1.
+Choose exactly one compliance mode (see the template). The form is general for every niche, so decide from Q2 (what they help with) and Q22 (industry rules). Only finance and medical/health clients need special modules; every other niche is `General`. If it's unclear, ask. Never default a finance client to Mode 1.
 
 ## Step 5: Flag gaps and contradictions
 Fill section 11 (Open questions for the client) with every `UNKNOWN`, vague answer ("not sure", blanks) or contradiction. Common ones: no recording/Q&A status, no refund policy, no testimonial permissions, a story without specifics.

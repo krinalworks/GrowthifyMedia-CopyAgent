@@ -11,7 +11,7 @@ It researches, writes and checks funnel copy for our clients (landing pages, Met
 
 | Say this in Claude | What happens |
 |---|---|
-| **"New client: <name>, onboarding form <link>, master doc <link>"** | Asks for every missing input in one message, then builds the client's **Agent Profile** (its memory) and lists open questions for the client |
+| **"New client: <name>, onboarding form <link>, master sheet <link>, master doc <link>"** | Asks for every missing input in one message, then builds the client's **Agent Profile** (its memory) and lists open questions for the client |
 | **"Research <client>"** | Researches Reddit, Quora, Google, Meta Ad Library and YouTube, then writes the **Research Draft** tab (pains, fears, frustrations, desires, benefits, searches, alternatives, objections, personas, angles) |
 | **"Funnel pack for <client>"** | Full funnel: research → landing page + headline bank → 30 static ads → 30 video + 5 retargeting scripts → 20 emails → WhatsApp community + 1-1 templates. Everything self-checked, with offer details matched across all assets |
 | **"Weekly ads for <client>"** | 10 static ads + 5 video scripts: ~70% new versions of winners, ~30% new concepts. No hook repeated from the last 4 weeks |
@@ -23,9 +23,13 @@ It researches, writes and checks funnel copy for our clients (landing pages, Met
 
 ---
 
-## Client onboarding form
+## Client onboarding: two documents
 
-Send new clients the **Growthify Media | Client Onboarding Form v2** Google Doc (make a copy per client). It has 33 questions, each asked once, and maps one-to-one to the Agent Profile, so the agent asks the team only for what the client left blank. Its text lives in `plugins/growthify-copy-agent/skills/new-client/references/onboarding-form.md`. If you change a question, change it in both places.
+Every client gets a copy of both templates in Drive:
+- **TEMPLATE | Growthify Media Client Onboarding Form v3** (Google Doc, 28 questions, general for every niche): offer, audience, story, proof, industry rules, numbers.
+- **TEMPLATE | Growthify Media Master Sheet v2** (Google Sheet, 8 tabs): contacts, links, files, tools and logins, workshop dates, scope, meetings, reports.
+
+Nothing is asked in both. Give the agent both links with "New client". It never reads or copies the Tools & Logins tab. Text versions: `new-client/references/onboarding-form.md` and `master-sheet.md`. If you change a question, change it in both places.
 
 ## Setup (once per person)
 
@@ -104,4 +108,4 @@ plugins/growthify-copy-agent/
   agents/copy-checker.md               ← independent reviewer for big batches
 ```
 
-**Version:** 0.3.2 · Ready for pilot. Delivery to Google Docs (new tab + formatting, or new formatted doc) verified with live tests.
+**Version:** 0.4.0 · Ready for pilot. Delivery to Google Docs (new tab + formatting, or new formatted doc) verified with live tests.

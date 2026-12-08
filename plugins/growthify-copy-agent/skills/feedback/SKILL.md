@@ -6,7 +6,7 @@ description: >
   "learn from this edit", "mark winners", "this ad won", "this didn't work", "approved", or pastes
   before/after versions of copy.
 metadata:
-  version: "0.3.2"
+  version: "0.4.0"
 ---
 
 # Feedback → Lessons & Winners

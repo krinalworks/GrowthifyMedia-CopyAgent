@@ -8,7 +8,7 @@
       "name": "growthify-copy-agent",
       "source": "./plugins/growthify-copy-agent",
       "description": "Growthify Media's AI copywriting department.",
-      "version": "0.3.2"
+      "version": "0.4.0"
     }
   ],
   "description": "Growthify Media internal plugins"

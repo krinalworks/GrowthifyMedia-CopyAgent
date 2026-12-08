@@ -6,7 +6,7 @@ description: >
   "research draft", "audience research", "find pains and desires", "competitor ads", "what are people
   searching", or before a funnel pack when no Research Draft exists.
 metadata:
-  version: "0.3.2"
+  version: "0.4.0"
 ---
 
 # Research → Research Draft

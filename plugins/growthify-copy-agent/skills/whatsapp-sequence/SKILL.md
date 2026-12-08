@@ -6,7 +6,7 @@ description: >
   should be used when the user asks for "WhatsApp sequence", "WhatsApp messages", "community
   messages", "group messages", "WABA templates", "WhatsApp reminders" or "follow-up on WhatsApp".
 metadata:
-  version: "0.3.2"
+  version: "0.4.0"
 ---
 
 # WhatsApp Sequences

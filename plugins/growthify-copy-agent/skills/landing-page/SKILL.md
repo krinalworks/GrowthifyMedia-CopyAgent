@@ -6,7 +6,7 @@ description: >
   "LP copy", "registration page", "sales page", "monthly LP", "new LP version", "rewrite the LP",
   or "headline options" for a Growthify client.
 metadata:
-  version: "0.3.2"
+  version: "0.4.0"
 ---
 
 # Landing Page Copy
