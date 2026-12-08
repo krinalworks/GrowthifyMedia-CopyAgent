@@ -7,7 +7,7 @@ description: >
   user says "check this copy", "review this", "is this compliant", "QC", "grade this", "will Meta reject
   this", "does this sound AI" or "proofread".
 metadata:
-  version: "0.4.1"
+  version: "0.4.2"
 ---
 
 # Copy Check
@@ -51,6 +51,7 @@ Treat its output as leads, not verdicts. Confirm each finding in context (e.g. "
 **6. Formatting (the reviewer's #2 complaint, YELLOW)**
 - Follows formatting-and-delivery.md §1: one H1, a header block, H2 per item, bold only on field labels, paragraphs of 1 to 3 lines, no leftover Markdown in the final doc, team notes at the end.
 - Matches the asset's format (fields, counts, CTA line, placeholders, subject A/B/C, send windows, template fields).
+- **Landing page:** RED if the total word count is over the format's budget (free webinar: 450 words), or if a free webinar page contains a story section or any paragraph longer than 2 lines.
 - **Static ads:** every CTA follows its own headline. RED if the same CTA wording appears on more than 2 ads, or generic CTAs (Register Now, Reserve Your Seat, Join Now, Book Now) appear more than 3 times in a batch.
 - **Video scripts:** every cold script has a coach introduction and a credibility line, and the credibility form varies across the batch (video-scripts skill).
 

@@ -108,4 +108,4 @@ plugins/growthify-copy-agent/
   agents/copy-checker.md               ← independent reviewer for big batches
 ```
 
-**Version:** 0.4.1 · Ready for pilot. Delivery to Google Docs (new tab + formatting, or new formatted doc) verified with live tests.
+**Version:** 0.4.2 · Ready for pilot. Delivery to Google Docs (new tab + formatting, or new formatted doc) verified with live tests.

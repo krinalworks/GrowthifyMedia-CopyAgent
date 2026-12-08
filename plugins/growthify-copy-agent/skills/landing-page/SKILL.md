@@ -6,7 +6,7 @@ description: >
   "LP copy", "registration page", "sales page", "monthly LP", "new LP version", "rewrite the LP",
   or "headline options" for a Growthify client.
 metadata:
-  version: "0.4.1"
+  version: "0.4.2"
 ---
 
 # Landing Page Copy
@@ -18,21 +18,35 @@ Funnel type · offer (name, price, format, days, duration, time, platform) · ve
 
 For a **monthly LP**, read the Asset Log and Lessons first. The new version must test a clearly different big idea or angle from the previous LP, not a reworded copy of it. State the hypothesis in the team notes.
 
-## Choose the format first (there is no fixed house order)
-Pick the format that fits the funnel and the audience's awareness level, and name it in the team notes with a one-line reason:
-| Format | Best for |
-|---|---|
-| **Brunson webinar registration page** (short: headline, 3 "secrets" bullets, host, CTA) | Warm/retargeted traffic, low-price or free webinars, mobile-heavy cold traffic that should register fast |
-| **Long-form webinar LP** (the order below: Hook → problem → mechanism → offer → proof → FAQ) | Cold, problem- or solution-aware traffic, paid ₹49–₹999 masterclasses, sceptical niches (finance, medical) |
-| **Hormozi value-equation page** (dream outcome → likelihood → time → effort → stack) | Offers where the main doubt is "will it work for me / how hard is it" |
-| **VSL page** (headline + video + bullets + CTA) | VSL funnels |
-| **Call-booking page** (who it's for, what happens on the call, qualification) | Appointment funnels |
-| **Challenge page** (day-by-day outcomes, community, live element) | 3 to 5 day challenges |
+## Choose the format by the offer (fixed rule, not a judgement call)
+| Offer | Format | Total length (body copy, excluding disclaimer and headline bank) |
+|---|---|---|
+| **Free webinar / masterclass / workshop** | **Free webinar page** (below). Always. | **250 to 450 words** |
+| Paid, up to ₹199 | Free webinar page plus a short "What's included" and "About the price" | 400 to 650 words |
+| Paid, ₹200 to ₹999, or finance / medical cold traffic | Long-form webinar LP (below), crisp version | 700 to 1,000 words |
+| VSL funnel | VSL page | 250 to 500 words |
+| Call booking | Call-booking page | 400 to 700 words |
+| 3 to 5 day challenge | Challenge page | 450 to 750 words |
+Use a longer format only if the user asks for it. State the format and the final word count in the team notes.
 
-## Long-form section order (webinar / masterclass)
+## Free webinar page (default for every free webinar)
+Crisp and scannable. People decide in seconds and the ask is free, so the page only has to answer: is this for me, what will I learn, who is teaching, when is it. **No storytelling sections.** No paragraph longer than 2 lines.
+1. **Hero:** preheading (`FREE LIVE WEBINAR | <day, date> | <time> | <duration>`) · H1 (max 12 words) · subheading (max 20 words) · CTA button · under-CTA line (max 10 words, only true facts).
+2. **Is this you?** 3 bullets, max 10 words each, in the audience's own words.
+3. **In this free webinar you'll learn:** 3 bullets (Brunson's 3 secrets), max 15 words each. Each bullet = one plain idea with a curiosity hook.
+4. **Your host:** `[DESIGN] photo` + 2 to 3 lines (max 40 words): name, who they help, one credential from the claims table. Story in one line at most.
+5. **Proof (only if available):** 2 to 3 `[CLIENT INPUT]` testimonial slots, max 25 words each.
+6. **Webinar details strip:** Date | Time | Duration | Platform | Price: FREE.
+7. **FAQ:** 3 to 5 questions, answers max 25 words each (recording? who is it for? is it really free? what if I miss it?). Unknown answers become `[INFORMATION REQUIRED]`.
+8. **Final CTA** with a one-line reminder of the main benefit.
+9. **Disclaimer** (compliance-general.md §5 plus the niche module).
+10. **Headline test bank** (team-facing, after the page).
+Repeat the CTA button after sections 3 and 5.
+
+## Long-form section order (paid ₹200+ or finance / medical cold traffic only)
 1. **Hero**: preheading (format · days · duration) · H1 · subheading · supporting line · trust strip · CTA · under-CTA line
-2. **The question / the moment**: open with a specific, recognisable moment or question
-3. **The real problem**: reframe the problem (the belief to break)
+2. **The moment**: 2 to 3 short lines, or 3 "Sound familiar?" bullets. Not a story.
+3. **The real problem**: 1 to 2 lines naming the belief to break, then 3 bullets max
 4. **The mechanism**: the named method, ideally two halves or a few clear steps
 5. **What you'll learn**: 3 to 5 cards, each one plain idea
 6. **Day-by-day / session breakdown**
@@ -40,7 +54,7 @@ Pick the format that fits the funnel and the audience's awareness level, and nam
 8. **What's included** (offer stack, Hormozi: raise dream outcome and likelihood, cut time and effort)
 9. **Who it's for / not for**
 10. **Proof**: `[CLIENT INPUT]` slots plus a compliance note; learning-outcome testimonials only for finance/medical
-11. **Meet your host**: Epiphany-Bridge story from the profile (section 5), plus a credential row (claims table only)
+11. **Meet your host**: a short Epiphany-Bridge story (max 60 words) from the profile (section 5), plus a credential row (claims table only)
 12. **About the price**: say plainly why it's low, and that there's an offer at the end (if true)
 13. **FAQ**: 8 to 13 real objections (Research Draft list 8 + the profile's hesitations), with honest answers; unknown policies become `[INFORMATION REQUIRED]`
 14. **Final CTA**
@@ -50,7 +64,11 @@ Pick the format that fits the funnel and the audience's awareness level, and nam
 For a **VSL page**, use: hook headline → VSL embed note → 3 bullets → CTA → who it's for → proof → host → FAQ → CTA. For a **call-booking page**, add a qualification section and a "what happens on the call" section.
 
 ## Writing rules
-- Max 90 words per section body. The whole LP should feel short. If a section doesn't move the reader to register, cut it.
+- Stay inside the total word budget for the format (table above). Count the words before delivery and put the count in the team notes. Over budget = cut, never deliver.
+- Section bodies: max 40 words on the free webinar page, max 80 on other formats.
+- Prefer bullets over paragraphs. Max 2 lines per paragraph on mobile.
+- Storytelling belongs only in the host section, and only in short form. Never open a free webinar page with a story.
+- If a section doesn't move the reader to register, cut it.
 - Disclaimers per compliance-general.md §5 (all clients) plus the niche module.
 - The H1 names the reader's situation or the result in plain words. No hype, no puns that need decoding.
 - Every section opens with its point. Cut warm-up sentences.

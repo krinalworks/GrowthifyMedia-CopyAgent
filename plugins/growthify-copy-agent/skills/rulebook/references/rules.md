@@ -1,4 +1,4 @@
-# Growthify Media rulebook (v0.4.1)
+# Growthify Media rulebook (v0.4.2)
 
 The rulebook for every Growthify asset. It was built from Growthify's approved client work, its onboarding form, its research template, its finance compliance handover and the team's direct answers. Follow it exactly.
 
@@ -33,7 +33,8 @@ So every asset must be: **short, scannable, plain and human.** When in doubt, cu
 | Reminder email | 60 to 150 words |
 | Nurture email | 120 to 250 words |
 | WhatsApp message | 30 to 90 words |
-| LP section body | max 90 words per section |
+| Free webinar LP | 250 to 450 words in total, max 40 words per section, no story sections |
+| Other LPs | per the landing-page format table, max 80 words per section |
 | Research Draft list item | bold label + one sentence |
 | NOTES FOR THE TEAM | max 10 bullets |
 

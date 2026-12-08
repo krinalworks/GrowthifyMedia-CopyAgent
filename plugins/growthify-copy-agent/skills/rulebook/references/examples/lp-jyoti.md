@@ -1,4 +1,5 @@
 # APPROVED EXAMPLE: Jyoti Shinde LP (₹51 medical masterclass)
+NOTE: this is a LONG-FORM page for a paid masterclass. Never use it as a model for a free webinar page; free webinars use the short Free webinar page format in the landing-page skill.
 
 Landing Page Copy 
 

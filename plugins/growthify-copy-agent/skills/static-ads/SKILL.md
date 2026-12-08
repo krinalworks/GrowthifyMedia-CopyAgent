@@ -6,7 +6,7 @@ description: >
   asks for "static ads", "image ad copy", "ad concepts", "30 ads", "ad headlines", "creative copy",
   or "Meta ad copy" for a Growthify client.
 metadata:
-  version: "0.4.1"
+  version: "0.4.2"
 ---
 
 # Static Image Ad Concepts
