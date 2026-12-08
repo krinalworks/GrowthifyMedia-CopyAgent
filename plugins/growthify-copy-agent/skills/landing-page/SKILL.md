@@ -18,7 +18,18 @@ Funnel type · offer (name, price, format, days, duration, time, platform) · ve
 
 For a **monthly LP**, read the Asset Log and Lessons first. The new version must test a clearly different big idea or angle from the previous LP, not a reworded copy of it. State the hypothesis in the team notes.
 
-## Section order (webinar / masterclass, default)
+## Choose the format first (there is no fixed house order)
+Pick the format that fits the funnel and the audience's awareness level, and name it in the team notes with a one-line reason:
+| Format | Best for |
+|---|---|
+| **Brunson webinar registration page** (short: headline, 3 "secrets" bullets, host, CTA) | Warm/retargeted traffic, low-price or free webinars, mobile-heavy cold traffic that should register fast |
+| **Long-form webinar LP** (the order below: Hook → problem → mechanism → offer → proof → FAQ) | Cold, problem- or solution-aware traffic, paid ₹49–₹999 masterclasses, sceptical niches (finance, medical) |
+| **Hormozi value-equation page** (dream outcome → likelihood → time → effort → stack) | Offers where the main doubt is "will it work for me / how hard is it" |
+| **VSL page** (headline + video + bullets + CTA) | VSL funnels |
+| **Call-booking page** (who it's for, what happens on the call, qualification) | Appointment funnels |
+| **Challenge page** (day-by-day outcomes, community, live element) | 3–5 day challenges |
+
+## Long-form section order (webinar / masterclass)
 1. **Hero**: preheading (format · days · duration) · H1 · subheading · supporting line · trust strip · CTA · under-CTA line
 2. **The question / the moment**: open with a specific, recognisable moment or question
 3. **The real problem**: reframe the problem (the belief to break)

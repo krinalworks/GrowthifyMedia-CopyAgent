@@ -485,7 +485,7 @@ Live Q\&A: not confirmed anywhere in the onboarding form. No message promises th
 
 Recording: not confirmed. No message says there is a recording, and no message says there isn't. Do not add "no replay" pressure unless the client confirms it is true. Inventing that is the fastest way to lose a room's trust when a replay later appears.
 
-The live-attendance argument in Message 14 uses the only genuinely true reason available: the three days are sequential and day one is the foundation. That is structural fact from the approved outline, not manufactured scarcity. Each attendance push in the sequence gives a different reason, per your repetition rule, so nothing says "don't miss this" twice.
+The live-attendance argument in Message 14 uses the only genuinely true reason available: the three days are sequential and day one is the foundation. That is structural fact from the approved outline, not manufactured scarcity. Each attendance push in the sequence gives a different reason, so nothing says "don't miss this" twice.
 
 Lead-time compression. If someone joins closer to the session, do not backfill the whole sequence. Recommended subsets:
 

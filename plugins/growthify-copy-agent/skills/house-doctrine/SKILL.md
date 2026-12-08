@@ -58,6 +58,7 @@ After drafting, run the `copy-check` skill on the draft (or use the `copy-checke
 3. Formatting: H1 for the asset title, H2 per section/item, plain paragraphs, a `-----` divider between items. Pageless-friendly: no tables except headline banks.
 4. End every asset with a **NOTES FOR THE TEAM** block covering: what's missing (`[INFORMATION REQUIRED]`), testing recommendation, compliance notes, and the Compliance Self-Check block for finance clients.
 5. Append one line to the **Asset Log** section of the client profile: date, asset, location link, status = Draft.
+6. Tell the user the asset is ready for **internal review**. Flow: Draft → Internal approved (a Growthify team member) → Client approved → Live. Never present copy as ready for the client before internal approval.
 
 ## 8. Never
 - Never publish, send or schedule anything. The agent drafts; humans approve.

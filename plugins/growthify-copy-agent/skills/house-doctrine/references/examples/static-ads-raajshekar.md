@@ -1,4 +1,5 @@
 # APPROVED EXAMPLE: Static ads + testing notes (Raajshekar)
+WARNING: some ads here (e.g. 02, 27, "Booked two points. Watched it run forty.") speak to the reader's own losses. This style ran into Meta issues and is BANNED for finance. Use this file for format, angle variety and testing notes only.
 
 # 30 META STATIC AD CONCEPTS
 

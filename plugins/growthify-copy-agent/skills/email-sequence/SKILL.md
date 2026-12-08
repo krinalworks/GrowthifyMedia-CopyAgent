@@ -43,7 +43,7 @@ Hi {{FIRST_NAME}},
 ## Writing rules
 - One idea per email. 60–200 words for reminders, 120–300 for nurture.
 - Subject lines: plain, curious, lowercase-friendly; no clickbait, no fake "Re:".
-- Each attendance push gives a **different true reason** (repetition rule). Never write "don't miss this" twice.
+- Each attendance push gives a **different true reason**. Never write "don't miss this" twice.
 - No invented replay, Q&A, bonuses or scarcity. Unknowns become `[INFORMATION REQUIRED]` in the team notes, not in the email.
 - Written to one person, signed by the coach.
 - Finance: the risk warning in the footer per mode; only "study" verbs.

@@ -1,11 +1,12 @@
 <!-- Agent note: items marked [CONFIRM] are current defaults. Follow them as written until the team changes them. -->
-# Growthify Media: House Copy Doctrine (DRAFT v0.3)
+# Growthify Media: House Copy Doctrine (v0.4)
 
 > Worked out by reading two approved client master files: **Raajshekar (Price Vibration Trading Masterclass, ₹99)** and **Dr. Jyoti Shinde (Telemedicine Setup Masterclass, ₹51)**.
 > Every rule below is something your team already does in those documents. Items marked **[CONFIRM]** are my reading of your work and need a yes/no from your team.
 > Once confirmed, this file becomes the agent's rulebook: the "SOP that lives in someone's head", written down.
 > v0.2 adds: the Simplicity rule (§0), frameworks (§A), the Meta creative-diversity rules (§B), the research SOP (§C) and the onboarding-form rules (§D).
 > v0.3 adds: the finance compliance module (§3), your research template (§C), the copywriter roster (§A). Andromeda is confirmed. Marathi is out of scope for now.
+> v0.4: team answers applied. No Search Console; no fixed LP order (choose an expert format); internal review → client approval; the finance personal-loss pattern is now banned (it caused ad issues).
 
 ---
 
@@ -38,8 +39,8 @@ The same asset set appears in both client files. This is the **Funnel Pack**:
 | # | Asset | Standard size | Notes |
 |---|---|---|---|
 | 1 | Research Draft | 1 doc tab | Shared with the client |
-| 2 | Landing page copy | 12–15 sections | Iterated V1 → V2 → V3; latest version on top **[CONFIRM]** |
-| 3 | Headline test bank | 5 headlines + angle + test recommendation | "Per house doctrine, test at least five" |
+| 2 | Landing page copy | 12–15 sections | Iterated V1 → V2 → V3; latest version on top |
+| 3 | Headline test bank | 5 headlines + angle + test recommendation | Always at least five headlines |
 | 4 | Static image ad concepts | **30** | Angle / Headline / Supporting Copy / Offer Line / CTA |
 | 5 | Video ad scripts | **30** (+ a V2 set of ~8 persona-led scripts) | Spoken scripts |
 | 6 | Retargeting video scripts | **5** | Audience: registered leads; goal: show-up |
@@ -77,9 +78,8 @@ The same asset set appears in both client files. This is the **Funnel Pack**:
   - **Mode 2, unregistered educator (e.g. Raajshekar):** every Meta rule and every banned claim / vocabulary / visual list still applies. Instead of the RA disclosures: say plainly that they are **not** SEBI-registered, education only, no tips/calls/advice.
   - In both modes the checker runs the handover's **self-check (§36)**, gives every asset a **Green / Yellow / Red grade (§37–39)** and attaches the **Compliance Self-Check block (§45)** to every finance deliverable. Red copy never reaches the team.
   - **Simplicity vs. compliance:** the handover's safe examples are correct but often wordy ("risk-aware market participation"). The agent keeps the *safety* and makes the words simpler. Good example: *"Most trades go wrong before you click buy."* (general, simple, safe). Bad example: *"Learn how research discipline supports informed market participation."* (safe, but nobody stops scrolling for it).
-  - **Conflict found in approved copy:** the Raajshekar LP V2 headline *"You were right about the direction. And you still lost money."* and ads like *"Booked two points. Watched it run forty."* speak to the viewer's personal losses. Your handover (§8, §20) bans exactly this pattern. **[CONFIRM]** Did these run without issues? If yes, the agent can allow a softer third-person version ("Most traders get the direction right and still lose the trade"); if not, they're banned.
+  - **BANNED (learned from live ad issues):** copy that tells the viewer about *their own* losses or mistakes, e.g. *"You were right about the direction. And you still lost money."* or *"Booked two points. Watched it run forty."* Raajshekar ads in this style ran into Meta issues. Use the general, third-person form instead: *"Most traders get the direction right and still lose the trade."* / *"Many traders exit at two points and watch price run forty."* The checker grades any second-person loss, mistake or financial-stress line in finance copy as **RED**.
 - **Medical / doctors:** registered practitioners only (registration verified at signup). No guaranteed patients, income or practice growth. Results in examples are illustrative.
-- **Medical / doctors:** see above.
 - **[CONFIRM]** Other niches you serve (business coaching, health/wellness, relationships, astrology, etc.), each needs its own short rule set.
 
 ---
@@ -101,7 +101,7 @@ The same asset set appears in both client files. This is the **Funnel Pack**:
 - Specific, concrete moments beat abstractions ("Booked two points. Watched it run forty."; "Six patients today. Four asked for a discount.").
 - Admits what the offer is *not* ("This masterclass does not promise to change your results").
 - Emoji use is deliberately rare (3 across 17 WhatsApp messages).
-- **No repetition across a sequence:** each attendance push gives a *different* reason ("per your repetition rule").
+- **No repetition across a sequence:** each attendance push gives a *different* reason.
 - **Quality flag:** the "That is not X. That is Y." reframe is a house signature, but it shows up many times per asset. Proposed cap: **max 1 per asset, max ~3 across a batch of 30.** It is also the most recognisable AI-writing tell. **[CONFIRM]**
 - **Language per client:** set in the client profile: English / Hindi / Hinglish, e.g. "simple English and Hindi", "Hinglish (English backbone, natural Hindi where it fits)". Marathi: out of scope for now.
 
@@ -115,7 +115,7 @@ Two section orders are in use:
 - **Jyoti:** Hero → Mirror Current Situation → New Opportunity → Unique Mechanism → What They'll Be Able To Do → Reduce Effort → Authority + Proof → Reduce Time Delay → Who It's For → Offer Stack → Objections/FAQ → Final CTA
 
 Inline tags for designers and the team: `[DESIGN]`, `[CLIENT INPUT]`, `[COMPLIANCE]`. Mark highlight words (gold/red) explicitly.
-**[CONFIRM]** Is one of these the house standard, or does it depend on the funnel type?
+**There is no fixed house order.** Growthify follows proven expert formats. For each LP, the agent picks the format that fits the funnel and the audience's awareness level (see the landing-page skill's format menu), and says which one it used and why in the team notes. The two orders above are approved examples, not templates to copy.
 
 ### Static image ad (×30)
 Batch header (Brand / Expert / Offer / Audience / Mechanism / Compliance), then per ad:
@@ -256,10 +256,10 @@ The onboarding form is the **starting point, not the truth**. Research checks it
 | **Reddit** | The audience's exact words: pains, failed attempts, objections, slang | Web search (`site:reddit.com …`) + reading threads |
 | **Quora** | The questions people ask, and how they phrase them | Web search (`site:quora.com …`) |
 | **Google search** | What people search: autocomplete, "People also ask", related searches | Web search + browser |
-| **Google Search Console** | Real queries reaching the *client's* site. Only works if the client has a website and gives access | **[CONFIRM]** Do you get GSC access from clients? Otherwise the agent uses Google Trends / autocomplete instead |
+| **Google search (manual-style)** | What people search **and what they don't**: autocomplete for many seed phrases ("how to…", "why…", "best…", "<niche> course", "<niche> vs…", Hindi/Hinglish variants), "People also ask", related searches, Google Trends comparisons. Thin or missing suggestions are a signal too: low demand, or the audience uses different words | Web search + browser. (Search Console is not used; clients don't give access.) |
 | **Meta Ad Library** | Competitors' live ads: angles, hooks, offers, prices, formats. **Ads running 30+ days are likely winners** | Browser (Claude in Chrome / Cowork), since the Ad Library has no full API in India |
 | YouTube comments | Language and objections under competitor/niche videos | Web search + browser |
-| Your question set | **[CONFIRM]** Please share it | Becomes the research checklist |
+| Growthify research questions | Afraid of · angry about · trends · secretly admire · want most · current/desired state · common path · seeing/hearing/feeling/thinking/doing | The Research Draft template below |
 
 **Research Draft output (the client-facing tab).** It follows your existing template (e.g. the "Krinal_Garima WS Research" doc), restructured so the "lists" your team always segregates come first:
 
@@ -324,11 +324,17 @@ Your form (8 parts, 38 questions) maps straight into the client profile in the S
 
 ---
 
-## 7. Open questions for the team
+## 7. Review & approval flow
 
-1. Which LP section order is the house standard, and when do you use the other?
-2. Which niches do you serve beyond trading and medical? Each needs a compliance rule set.
-3. Who usually gives final approval, and what do they reject most often? (This becomes the checker's rubric.)
-4. Is there a prompt or Claude Project instruction your team already pastes in? Phrases like "per house doctrine" and "your repetition rule" suggest yes. **Please share it. It's the most valuable input for the agent.**
-5. Did the Raajshekar "you still lost money" style ads run without Meta issues? (See §3.)
-6. Do you get Google Search Console access from clients?
+1. **Agent drafts** and self-checks (copy-check). Status: `Draft`.
+2. **A Growthify team member reviews first** (internal). Status: `Internal approved`, or feedback goes back via the feedback skill.
+3. **Then the client reviews** (commenter access on the master doc). Status: `Client approved`.
+4. Status: `Live` once it runs.
+
+Nothing reaches the client before an internal approval. The Research Draft tab counts too: it is written for the client, but it's shared only after internal review.
+
+## 8. Open questions for the team
+
+1. Which niches do you serve beyond trading and medical? Each needs a compliance rule set.
+2. What does the internal reviewer reject most often? (This becomes the checker's rubric.)
+3. Which Raajshekar ads exactly ran into issues, and what did Meta say? (This sharpens the finance rules.)

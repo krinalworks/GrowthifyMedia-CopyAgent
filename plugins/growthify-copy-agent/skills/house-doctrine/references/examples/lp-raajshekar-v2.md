@@ -1,5 +1,5 @@
 # APPROVED EXAMPLE: Raajshekar, LP Version 2 (₹99 trading masterclass, unregistered educator)
-Use for structure, rhythm and plainness. Never reuse its facts for another client. Note: the H1 speaks to personal losses. Under the finance module this pattern is restricted (see compliance-finance.md §8, §20).
+Use for structure, rhythm and plainness. Never reuse its facts for another client. WARNING: the H1 and some ads in this file speak to the reader's personal losses. Ads in this style ran into Meta issues, so this pattern is BANNED for finance copy (doctrine §3). Do not copy it; use the third-person form.
 
 # LANDING PAGE COPY | VERSION 2
 
@@ -235,7 +235,7 @@ This masterclass is for educational purposes only. It does not constitute invest
 
 # HEADLINE TEST BANK
 
-Per house doctrine, test at least five. Same offer, same traffic, headline is the variable.
+Test at least five. Same offer, same traffic, headline is the variable.
 
 |  |  |  |
 | :-: | :-: | :-: |

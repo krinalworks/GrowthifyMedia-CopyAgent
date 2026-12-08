@@ -81,4 +81,4 @@ plugins/growthify-copy-agent/
   agents/copy-checker.md               ← independent reviewer for big batches
 ```
 
-**Version:** 0.1.0 · Pilot stage. Not yet tested on a live client.
+**Version:** 0.2.0 · Pilot stage. Not yet tested on a live client.

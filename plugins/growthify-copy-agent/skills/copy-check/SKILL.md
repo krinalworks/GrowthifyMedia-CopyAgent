@@ -23,6 +23,7 @@ Load `house-doctrine`, the client's Agent Profile and (for finance) `../house-do
 
 **2. Compliance**
 - Meta: no personal attributes ("Are you broke / in debt / losing money / depressed…"); no guaranteed outcomes; no before/after promises; the non-affiliation disclaimer on LPs.
+- Finance, **automatic RED**: any second-person line about the reader's own losses, mistakes, stress or money situation ("you lost", "you booked two points", "your exits", "you still lose"). Ads in this style caused live Meta issues. Fix: rewrite it in general third-person form ("Most traders…", "Many traders…").
 - Finance: run the self-check questions in compliance-finance.md §36; scan for every phrase in §18, §19, §20 and §42; check the emoji rules (§27); disclosures and risk warning per mode; the exact warning text unaltered.
 - Medical: no guaranteed patients, income or growth; the registered-practitioners line where relevant; founder results framed as hers.
 - Testimonials: learning outcomes only for finance/medical.
