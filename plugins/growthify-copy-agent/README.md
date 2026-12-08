@@ -20,9 +20,9 @@ Growthify Media's AI copywriting department, running inside Claude.
 3. Optional, for Meta Ad Library and Google research: enable Claude in Chrome / browser use.
 
 ## How it works
-- **House rules:** `skills/house-doctrine/references/doctrine.md`. Edit this file to change how the agent writes. Priority: Truth → Compliance → Simplicity → Frameworks.
-- **Finance compliance:** `skills/house-doctrine/references/compliance-finance.md` (the SEBI/Meta handover).
-- **Approved examples:** `skills/house-doctrine/references/examples/`. Add your best approved copy here; it's the biggest quality lever.
+- **House rules:** `skills/rulebook/references/rules.md`. Edit this file to change how the agent writes. Priority: Truth → Compliance → Simplicity → Frameworks.
+- **Finance compliance:** `skills/rulebook/references/compliance-finance.md` (the SEBI/Meta handover).
+- **Approved examples:** `skills/rulebook/references/examples/`. Add your best approved copy here; it's the biggest quality lever.
 - **Client memory:** one Google Doc per client, `<Client> | Agent Profile` (claims, language, compliance mode, lessons, winners, asset log).
 - **Delivery:** into the client's master Copy Assets doc (an empty tab named for the asset), or a new Google Doc if editing isn't possible.
 - The agent **never publishes or sends anything**. Humans review and approve.

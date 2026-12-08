@@ -6,12 +6,12 @@ description: >
   "LP copy", "registration page", "sales page", "monthly LP", "new LP version", "rewrite the LP",
   or "headline options" for a Growthify client.
 metadata:
-  version: "0.3.0"
+  version: "0.3.1"
 ---
 
 # Landing Page Copy
 
-Follow the `house-doctrine` 8-step workflow. Load the client's Agent Profile and the latest Research Draft. Read `../house-doctrine/references/examples/lp-raajshekar-v2.md` and `lp-jyoti.md` for structure and voice.
+Follow the `rulebook` 8-step workflow. Load the client's Agent Profile and the latest Research Draft. Read `../rulebook/references/examples/lp-raajshekar-v2.md` and `lp-jyoti.md` for structure and voice.
 
 ## Inputs to confirm (ask once, only if missing)
 Funnel type · offer (name, price, format, days, duration, time, platform) · version purpose (new funnel / monthly refresh / angle test) · which angle or persona to lead with (default: the strongest from the Research Draft).

@@ -6,12 +6,12 @@ description: >
   asks for "static ads", "image ad copy", "ad concepts", "30 ads", "ad headlines", "creative copy",
   or "Meta ad copy" for a Growthify client.
 metadata:
-  version: "0.3.0"
+  version: "0.3.1"
 ---
 
 # Static Image Ad Concepts
 
-Follow the `house-doctrine` 8-step workflow. Load the Agent Profile (including Lessons and Winners) and the Research Draft. Read `../house-doctrine/references/examples/static-ads-raajshekar.md` for format and testing notes.
+Follow the `rulebook` 8-step workflow. Load the Agent Profile (including Lessons and Winners) and the Research Draft. Read `../rulebook/references/examples/static-ads-raajshekar.md` for format and testing notes.
 
 ## Default batch: 30 concepts (a full funnel) · weekly batch: see `weekly-ads`
 
@@ -37,7 +37,7 @@ Batch header (bold-label lines): Brand | Expert | Offer | Audience | Mechanism |
 ## Writing rules
 - Headlines readable in under 2 seconds on a phone: max 10 words, short common words. Supporting copy max 25 words.
 - One idea per ad. If an ad needs two ideas, it is two ads.
-- Finance: apply doctrine §3.1 (no second-person losses, no implied outcomes, no certainty words, study verbs only). The Raajshekar example contains ads in the banned style; use it for format only.
+- Finance: apply rules.md §3.1 (no second-person losses, no implied outcomes, no certainty words, study verbs only). The Raajshekar example contains ads in the banned style; use it for format only.
 - Specific beats general ("Six patients today. Four asked for a discount.").
 - Pain describes the situation, never the viewer's personal attributes (Meta). For finance, follow compliance-finance.md §8, §20, §22 (safe hook categories) and §42 (dangerous vocabulary).
 - Use only claims from the profile's claims table.

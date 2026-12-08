@@ -7,12 +7,12 @@ description: >
   the user says "funnel pack", "full funnel", "build the funnel", "all assets for <client>",
   "new funnel for <client>" or "do everything for <client>".
 metadata:
-  version: "0.3.0"
+  version: "0.3.1"
 ---
 
 # Funnel Pack (autonomous end-to-end run)
 
-Follow the `house-doctrine` 8-step workflow.
+Follow the `rulebook` 8-step workflow.
 
 ## Run order
 | Step | Skill | Output tab | Gate |

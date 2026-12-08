@@ -6,12 +6,12 @@ description: >
   when the user asks for "primary text", "ad captions", "Meta ad text", "Facebook ad copy", "ad copy to go
   with the creatives", "Google Ads copy", "search ads", "RSA headlines" or "Google ad headlines".
 metadata:
-  version: "0.3.0"
+  version: "0.3.1"
 ---
 
 # Meta Ad Text and Google Ads Copy
 
-Follow the `house-doctrine` 8-step workflow. Load the Agent Profile, the Research Draft and the latest static ads / video scripts (the text should pair with them).
+Follow the `rulebook` 8-step workflow. Load the Agent Profile, the Research Draft and the latest static ads / video scripts (the text should pair with them).
 
 ## A. Meta ad text (default: 10 sets)
 Each set pairs with a creative (static ad or video script number) or stands alone.

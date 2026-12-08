@@ -6,12 +6,12 @@ description: >
   This skill should be used when the user says "weekly ads", "this week's ads", "weekly headlines",
   "weekly scripts", "new ad batch", "refresh creatives" or "ads for <client> this week".
 metadata:
-  version: "0.3.0"
+  version: "0.3.1"
 ---
 
 # Weekly Ad Batch
 
-Follow the `house-doctrine` 8-step workflow. Load the Agent Profile (**Winners, Lessons and Asset Log are essential here**) and the Research Draft.
+Follow the `rulebook` 8-step workflow. Load the Agent Profile (**Winners, Lessons and Asset Log are essential here**) and the Research Draft.
 
 ## Default batch (adjust if the user specifies)
 - **10 static ad concepts** (static-ads format)

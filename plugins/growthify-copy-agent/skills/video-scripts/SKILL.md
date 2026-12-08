@@ -6,12 +6,12 @@ description: >
   "UGC scripts", "VSL script", "retargeting scripts", "30 scripts", or "talking head scripts"
   for a Growthify client.
 metadata:
-  version: "0.3.0"
+  version: "0.3.1"
 ---
 
 # Video Ad, VSL & Retargeting Scripts
 
-Follow the `house-doctrine` 8-step workflow. Load the Agent Profile (Lessons, Winners) and the Research Draft. Read `../house-doctrine/references/examples/video-scripts.md` (persona-led V2 format plus retargeting).
+Follow the `rulebook` 8-step workflow. Load the Agent Profile (Lessons, Winners) and the Research Draft. Read `../rulebook/references/examples/video-scripts.md` (persona-led V2 format plus retargeting).
 
 ## Types and default counts
 | Type | Count (funnel pack) | Length | Purpose |

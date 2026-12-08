@@ -6,12 +6,12 @@ description: >
   should be used when the user asks for "WhatsApp sequence", "WhatsApp messages", "community
   messages", "group messages", "WABA templates", "WhatsApp reminders" or "follow-up on WhatsApp".
 metadata:
-  version: "0.3.0"
+  version: "0.3.1"
 ---
 
 # WhatsApp Sequences
 
-Follow the `house-doctrine` 8-step workflow. Load the Agent Profile and the Research Draft. Read `../house-doctrine/references/examples/whatsapp.md`.
+Follow the `rulebook` 8-step workflow. Load the Agent Profile and the Research Draft. Read `../rulebook/references/examples/whatsapp.md`.
 
 ## A. Community sequence (~17 messages, from joining to live)
 Per message:

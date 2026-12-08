@@ -1,5 +1,5 @@
 # APPROVED EXAMPLE: Raajshekar, LP Version 2 (₹99 trading masterclass, unregistered educator)
-Use for structure, rhythm and plainness. Never reuse its facts for another client. WARNING: the H1 and some ads in this file speak to the reader's personal losses. Ads in this style ran into Meta issues, so this pattern is BANNED for finance copy (doctrine §3). Do not copy it; use the third-person form.
+Use for structure, rhythm and plainness. Never reuse its facts for another client. WARNING: the H1 and some ads in this file speak to the reader's personal losses. Ads in this style ran into Meta issues, so this pattern is BANNED for finance copy (rules.md §3). Do not copy it; use the third-person form.
 
 # LANDING PAGE COPY | VERSION 2
 

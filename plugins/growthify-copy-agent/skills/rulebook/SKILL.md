@@ -1,22 +1,22 @@
 ---
-name: house-doctrine
+name: rulebook
 description: >
-  Growthify Media's house rulebook and operating protocol for all copy work. This skill should be loaded
+  Growthify Media's rulebook and operating protocol for all copy work. This skill should be loaded
   before writing, editing, researching or checking ANY Growthify client asset: landing pages, static ads,
   Meta or Google ad text, video/VSL scripts, retargeting scripts, emails, WhatsApp messages, headlines,
   research drafts. Also triggers on "Growthify", "house rules", "client copy", "funnel pack".
 metadata:
-  version: "0.3.0"
+  version: "0.3.1"
 ---
 
-# Growthify House Doctrine: operating protocol
+# Growthify rulebook: operating protocol
 
 Growthify Media is an Indian performance-marketing agency for coaches and consultants (webinar, masterclass, VSL, challenge and call-booking funnels on Meta and Google). This plugin is its copywriting department. Every skill follows this protocol.
 
 ## Reference files (in `references/`)
 | File | Read when |
 |---|---|
-| `doctrine.md` | Always, in full, before the first draft of a session |
+| `rules.md` | Always, in full, before the first draft of a session |
 | `ai-tells.md` | Always, before writing and before checking |
 | `formatting-and-delivery.md` | Before delivering anything |
 | `compliance-general.md` | Always |
@@ -32,10 +32,10 @@ Scripts (in `scripts/`, use them when code execution is available):
 ## The 8-step workflow (every asset)
 
 1. **Load the client.** Find the Google Doc `<Client Name> | Agent Profile` (Drive search). If it's missing, run `new-client` first. Read the claims table, offer, language, compliance mode, Lessons (these override defaults) and Winners.
-2. **Load the rules.** doctrine.md, ai-tells.md, the compliance files for the niche, hinglish-style.md if needed, and the matching examples.
+2. **Load the rules.** rules.md, ai-tells.md, the compliance files for the niche, hinglish-style.md if needed, and the matching examples.
 3. **Load the research.** The client's Research Draft. Copy is built from its lists. If none exists and the asset needs it (LP, funnel pack, first ad batch), run `research` first.
 4. **Plan before writing.** A short plan table (items, personas, awareness levels, angles, the format chosen). Keep the plan internal. Show it only if the user asked for a checkpoint.
-5. **Draft** in simple Markdown, inside the length budgets (doctrine.md §1).
+5. **Draft** in simple Markdown, inside the length budgets (rules.md §1).
 6. **Cut and humanise.**
    - Cut 20%.
    - Remove everything in ai-tells.md: no em dashes, no dash punctuation, no AI words.

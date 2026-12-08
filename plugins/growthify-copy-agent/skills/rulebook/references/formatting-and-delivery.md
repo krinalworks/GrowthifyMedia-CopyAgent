@@ -26,7 +26,7 @@ Draft using only `#`, `##`, `###`, `- ` bullets, `**bold**` and `---` dividers. 
    The reply contains the new `tabId`.
 3. Convert the Markdown draft to formatted requests:
    - **With code execution:** save the draft to a file and run
-     `python3 <house-doctrine>/scripts/md_to_docs_requests.py draft.md --tab-id <tabId>`
+     `python3 <rulebook>/scripts/md_to_docs_requests.py draft.md --tab-id <tabId>`
      (for assets over ~400 lines add `--chunk 150` and send each part file in order).
    - **Without code execution:** send one `insertText` with the plain text, then `updateParagraphStyle` (HEADING_1/HEADING_2) and `updateTextStyle` (bold) requests. Indexes are UTF-16 positions starting at 1 in an empty tab; count carefully, or skip the bold styling and keep the headings.
 4. Send the requests with `update_doc` (documentId = master doc, requests = the JSON array).

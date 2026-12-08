@@ -1,4 +1,4 @@
-# Growthify Media House Doctrine (v0.3)
+# Growthify Media rulebook (v0.3.1)
 
 The rulebook for every Growthify asset. It was built from Growthify's approved client work, its onboarding form, its research template, its finance compliance handover and the team's direct answers. Follow it exactly.
 

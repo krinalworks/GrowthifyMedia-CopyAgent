@@ -21,7 +21,7 @@ Write it the way an Indian professional speaks on a video call or types on Whats
 - Numbers and prices in digits: ₹99, 3 दिन.
 
 ## Both
-- All doctrine rules still apply: simplicity, AI tells, compliance and length budgets.
+- All the rules still apply: simplicity, AI tells, compliance and length budgets.
 - Compliance applies in every language. "Paisa kamao" is as banned as "earn money".
 - Video scripts: write exactly how the coach would speak, including natural fillers sparingly ("dekhiye", "simple hai").
 - If the profile says "simple English and Hindi", write in simple English and give a Hinglish version of the hook line only when asked.

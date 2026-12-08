@@ -6,12 +6,12 @@ description: >
   "research draft", "audience research", "find pains and desires", "competitor ads", "what are people
   searching", or before a funnel pack when no Research Draft exists.
 metadata:
-  version: "0.3.0"
+  version: "0.3.1"
 ---
 
 # Research → Research Draft
 
-Load `house-doctrine` and the client's Agent Profile first. The onboarding form is the starting point, not the truth. Research checks it and fills its gaps.
+Load `rulebook` and the client's Agent Profile first. The onboarding form is the starting point, not the truth. Research checks it and fills its gaps.
 
 ## Step 1: Gather (aim for real language, not summaries)
 Work through these sources. Record findings in a scratch file as you go: exact phrases, plus where they came from.
@@ -74,5 +74,5 @@ Write `Research: Internal Notes` with:
 - **No links in the client-facing draft.** Exception: a statistic intended for copy carries a one-line source.
 - Search queries and quotes must be real (found in Step 1). Never fabricate them. If a list is thin, say "limited data" rather than pad it.
 - Finance/medical: the Research Draft is shared with the client, so it must not contain non-compliant suggestions (no "promise returns" angles).
-- Deliver to the `Research Draft` tab per the house-doctrine delivery protocol. Update the profile: link the draft, add personas to section 3, and mark any claims `disputed` if research contradicts them.
+- Deliver to the `Research Draft` tab per the rulebook delivery protocol. Update the profile: link the draft, add personas to section 3, and mark any claims `disputed` if research contradicts them.
 - Reply to the user with: the doc link, the 3 biggest insights in one line each, and the top contradictions or open questions.

@@ -6,12 +6,12 @@ description: >
   "onboard client", "set up <client>", "create client profile", "add a client", shares an onboarding
   form link, or when any other Growthify skill finds no Agent Profile for the client.
 metadata:
-  version: "0.3.0"
+  version: "0.3.1"
 ---
 
 # New Client → Agent Profile
 
-Load the `house-doctrine` skill first (doctrine.md, compliance routing in §3, formatting-and-delivery.md).
+Load the `rulebook` skill first (rules.md, compliance routing in §3, formatting-and-delivery.md).
 
 ## Goal
 Produce one Google Doc, `<Client Name> | Agent Profile`, following `references/client-profile-template.md` exactly. Every other skill reads it. It is the client's memory.

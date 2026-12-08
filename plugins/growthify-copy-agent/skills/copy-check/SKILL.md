@@ -7,16 +7,16 @@ description: >
   user says "check this copy", "review this", "is this compliant", "QC", "grade this", "will Meta reject
   this", "does this sound AI" or "proofread".
 metadata:
-  version: "0.3.0"
+  version: "0.3.1"
 ---
 
 # Copy Check
 
-Load `house-doctrine` (doctrine.md, ai-tells.md, compliance-general.md, plus compliance-finance.md or compliance-medical.md for those niches) and the client's Agent Profile. Check against the written rules, not taste. Be strict: the team would rather fix a flagged line than have an ad account restricted or a draft rejected.
+Load `rulebook` (rules.md, ai-tells.md, compliance-general.md, plus compliance-finance.md or compliance-medical.md for those niches) and the client's Agent Profile. Check against the written rules, not taste. Be strict: the team would rather fix a flagged line than have an ad account restricted or a draft rejected.
 
 ## Step 0: Automated pass (if code execution is available)
 Save the draft to a file and run:
-`python3 <house-doctrine>/scripts/lint_copy.py draft.md [--finance | --medical]`
+`python3 <rulebook>/scripts/lint_copy.py draft.md [--finance | --medical]`
 Treat its output as leads, not verdicts. Confirm each finding in context (e.g. "best" in team notes is fine). Then do the manual checks below. The linter misses meaning, so never skip them.
 
 ## The 8 checks
@@ -29,12 +29,12 @@ Treat its output as leads, not verdicts. Confirm each finding in context (e.g. "
 
 **2. Compliance (RED if broken)**
 - General (every client): no personal attributes ("you" + problem or condition), no income or opportunity claims, no guarantees, no before/after, no fake urgency, the ad matches the LP. See compliance-general.md §8.
-- Finance: compliance-finance.md self-check (§36), banned lists (§18 to §20, §42), emojis (§27), disclosures per mode, the exact risk warning. Plus the doctrine §3.1 Meta lessons. **Automatic RED:** any second-person line about the reader's own losses, mistakes, stress or money ("you lost", "your exits", "booked two points" addressed to the reader), and any implied outcome or certainty ("know where price will stop", "clarity on exits makes every decision simpler"). Rewrite in general, study-based terms.
+- Finance: compliance-finance.md self-check (§36), banned lists (§18 to §20, §42), emojis (§27), disclosures per mode, the exact risk warning. Plus the rules.md §3.1 Meta lessons. **Automatic RED:** any second-person line about the reader's own losses, mistakes, stress or money ("you lost", "your exits", "booked two points" addressed to the reader), and any implied outcome or certainty ("know where price will stop", "clarity on exits makes every decision simpler"). Rewrite in general, study-based terms.
 - Medical/health: compliance-medical.md self-check §6.
 
 **3. Over-information (the reviewer's #1 complaint, YELLOW)**
 - More than one main idea in an ad or email.
-- Over the length budget (doctrine.md §1).
+- Over the length budget (rules.md §1).
 - More than 3 supporting points for a claim; framework explained instead of used; warm-up sentences; repeated points.
 - Team notes over 10 bullets.
 

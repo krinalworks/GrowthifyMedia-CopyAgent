@@ -6,7 +6,7 @@ description: >
   "learn from this edit", "mark winners", "this ad won", "this didn't work", "approved", or pastes
   before/after versions of copy.
 metadata:
-  version: "0.3.0"
+  version: "0.3.1"
 ---
 
 # Feedback → Lessons & Winners
@@ -27,7 +27,7 @@ Load the client's Agent Profile (you'll write to it with the Google Docs `update
    - Bad: "Make copy better."
 4. **Decide the scope.**
    - Client-specific → the profile's §8 Lessons (newest first).
-   - Agency-wide (the same lesson for 2+ clients, or the user says "always") → tell the user it belongs in the house doctrine, and give the exact line plus the file to edit (`plugins/growthify-copy-agent/skills/house-doctrine/references/doctrine.md` or `ai-tells.md` on GitHub).
+   - Agency-wide (the same lesson for 2+ clients, or the user says "always") → tell the user it belongs in the rulebook, and give the exact line plus the file to edit (`plugins/growthify-copy-agent/skills/rulebook/references/rules.md` or `ai-tells.md` on GitHub).
 5. **Winners/losers** → the profile's §9 Winners, with tags (persona · awareness · angle · format) and the metric. Mark losers too ("LOSER:") so angles that don't work aren't repeated.
 6. **Update the status** in the §10 Asset Log (Approved / Live).
 7. **Confirm** to the user, in a few lines, what was learned and where it was saved.
