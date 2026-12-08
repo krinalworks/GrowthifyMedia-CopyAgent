@@ -1,5 +1,6 @@
 # APPROVED EXAMPLE: Static ads + testing notes (Raajshekar)
 WARNING: some ads here (e.g. 02, 27, "Booked two points. Watched it run forty.") speak to the reader's own losses. This style ran into Meta issues and is BANNED for finance. Use this file for format, angle variety and testing notes only.
+WARNING 2: the CTAs here rotate 4 generic lines (Register Now, Reserve Your Seat…). That is OUTDATED. Every CTA must now be unique and synced to its own headline (static-ads skill, CTA rules).
 
 # 30 META STATIC AD CONCEPTS
 

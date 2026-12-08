@@ -6,7 +6,7 @@ description: >
   "onboard client", "set up <client>", "create client profile", "add a client", shares an onboarding
   form or master sheet link, or when any other Growthify skill finds no Agent Profile for the client.
 metadata:
-  version: "0.4.0"
+  version: "0.4.1"
 ---
 
 # New Client → Agent Profile
@@ -46,8 +46,9 @@ Choose exactly one compliance mode (see the template). The form is general for e
 Fill section 11 (Open questions for the client) with every `UNKNOWN`, vague answer ("not sure", blanks) or contradiction. Common ones: no recording/Q&A status, no refund policy, no testimonial permissions, a story without specifics.
 
 ## Step 6: Save and report
-1. Create the profile doc with **Method B** in formatting-and-delivery.md (HTML → Google Doc via the Drive `create_file` tool, `contentMimeType: text/html`), in the same folder as the master doc if known. H1 title, H2 per section, tables as real tables. Because the agent creates this doc, it can always edit it later.
-2. Reply to the user with the profile link, the compliance mode and language chosen, the open questions (numbered, ready to forward to the client), and a recommended next step (usually `research`).
+1. Create the profile doc (HTML → Google Doc via the Drive `create_file` tool, `contentMimeType: text/html`), in the client's folder if known. H1 title, H2 per section, tables as real tables. Because the agent creates this doc, it can always edit it later.
+2. Set up the client's ONE Copy Assets doc (formatting-and-delivery.md section 3). If the team gave a master doc link, save that link (the first asset delivery will confirm the agent can add tabs to it; if not, it switches once to a new `<Client> | Copy Assets` doc). If no master doc was given, create `<Client> | Copy Assets` now (Step 4 there). Save the working doc's link in profile section 0. Every later asset becomes a tab in it.
+3. Reply to the user with the profile link, the Copy Assets doc link, the compliance mode and language chosen, the open questions (numbered, ready to forward to the client), and a recommended next step (usually `research`).
 
 ## Rules
 - Keep the client's own words for story, misconceptions and feelings. Don't polish them; copywriters need the raw language.

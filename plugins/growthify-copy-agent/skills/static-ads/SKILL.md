@@ -6,7 +6,7 @@ description: >
   asks for "static ads", "image ad copy", "ad concepts", "30 ads", "ad headlines", "creative copy",
   or "Meta ad copy" for a Growthify client.
 metadata:
-  version: "0.4.0"
+  version: "0.4.1"
 ---
 
 # Static Image Ad Concepts
@@ -25,11 +25,11 @@ Before writing a single headline, plan the batch as a table: # · persona · awa
 ## Per-ad format (copy = only the text inside the image)
 ```
 AD 01: <short name>
-Persona: <A/B/C> | Awareness: <level> | Angle: <type>, <specific angle>
+Persona: <A/B/C> | Awareness: <level> | Angle: <type>, <specific angle> | CTA type: <type>
 Headline: (max ~10 words; the scroll-stopper)
 Supporting Copy: (1 to 2 short sentences)
 Offer Line: (format | price | live), optional
-CTA: (the client's CTA or "Reserve Your Seat" / "Register Now")
+CTA: (unique to this ad, 2 to 5 words, continues the headline; see CTA rules)
 Visual note: (one line for the designer, compliant with the niche visual rules)
 ```
 Batch header (bold-label lines): Brand | Expert | Offer | Audience | Mechanism | Compliance line.
@@ -41,6 +41,24 @@ Batch header (bold-label lines): Brand | Expert | Offer | Audience | Mechanism |
 - Specific beats general ("Six patients today. Four asked for a discount.").
 - Pain describes the situation, never the viewer's personal attributes (Meta). For finance, follow compliance-finance.md §8, §20, §22 (safe hook categories) and §42 (dangerous vocabulary).
 - Use only claims from the profile's claims table.
+
+## CTA rules (the text on the image)
+The CTA is part of the ad's idea, not a fixed footer. Read the headline and supporting copy, then write the CTA as the natural next step of *that* ad.
+- **Unique:** no CTA wording used more than twice in a batch. Generic CTAs ("Register Now", "Reserve Your Seat", "Join Now", "Book Now") may appear at most 3 times in a 30-ad batch, and only on direct-offer ads.
+- **Synced:** a pain headline gets a solution CTA; a myth-bust gets a "see the real reason" CTA; a curiosity headline gets a CTA that promises the answer; a price/offer ad gets a direct action CTA.
+- **Clickable:** 2 to 5 words, starts with a verb or "Yes/Show me", concrete, says what they get. Must fit on a button.
+- **Mix the CTA types** across the batch and tag each ad's type: Action · Solution · Curiosity · Benefit · Low-risk (price) · Identity.
+- Compliance still applies: no outcome promises in the CTA ("Start Earning Today" is banned for finance; "See The Method Live" is fine).
+
+| Headline (example) | Weak CTA | Synced CTA | Type |
+|---|---|---|---|
+| Your patients ask the same 5 questions every day | Register Now | Get Your Free Time Back | Solution |
+| More indicators. More confusion. | Reserve Your Seat | See The 3 That Matter | Curiosity |
+| Why most diets stop working in week 3 | Join Now | Find Out What Changes | Curiosity |
+| 2 hours. ₹99. Live on Zoom. | Book Now | Grab Your ₹99 Seat | Low-risk |
+| For doctors who want weekends back | Register | Yes, I Want My Weekends | Identity |
+
+The Meta **button** (Sign Up / Learn More / Book Now) is chosen in Ads Manager and is separate. Note the recommended button in the team notes, once for the batch.
 
 ## Testing notes (required at the end)
 - **Launch set of 8**: the widest spread of hypotheses, with a one-line reason each.

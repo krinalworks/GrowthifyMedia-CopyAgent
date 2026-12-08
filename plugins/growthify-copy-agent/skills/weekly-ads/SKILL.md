@@ -6,7 +6,7 @@ description: >
   This skill should be used when the user says "weekly ads", "this week's ads", "weekly headlines",
   "weekly scripts", "new ad batch", "refresh creatives" or "ads for <client> this week".
 metadata:
-  version: "0.4.0"
+  version: "0.4.1"
 ---
 
 # Weekly Ad Batch
@@ -32,7 +32,7 @@ Follow the `rulebook` 8-step workflow. Load the Agent Profile (**Winners, Lesson
 ## Step 3: Write, check, deliver
 - Write per the static-ads and video-scripts rules.
 - Run `copy-check` (diversity checks are mandatory here, including against previous weeks).
-- Deliver to a tab named `Weekly Ads | <YYYY>-W<week>` (or the fallback doc).
+- Deliver to a tab named `Weekly Ads | <YYYY>-W<week>` in the client's Copy Assets doc.
 - Team notes: what each new ad tests, which 5 to launch first, and a reminder to mark winners in the profile (section 9) before next week.
 - Log it in the Asset Log.
 

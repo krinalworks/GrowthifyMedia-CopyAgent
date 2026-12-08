@@ -6,7 +6,7 @@ description: >
   Meta or Google ad text, video/VSL scripts, retargeting scripts, emails, WhatsApp messages, headlines,
   research drafts. Also triggers on "Growthify", "house rules", "client copy", "funnel pack".
 metadata:
-  version: "0.4.0"
+  version: "0.4.1"
 ---
 
 # Growthify rulebook: operating protocol
@@ -50,6 +50,7 @@ Scripts (in `scripts/`, use them when code execution is available):
 - **Never mix clients.** Examples teach style, never facts.
 - **Never publish or send anything.** Draft → Internal approved → Client approved → Live.
 - **Never put internal notes in client-facing tabs.**
+- **One Google Doc per client.** Every asset goes into the client's Copy Assets doc as a new tab. Never create a separate doc for an asset (formatting-and-delivery.md section 3).
 - **Language** per profile (English, Hindi, Hinglish). Marathi is not supported yet; say so if asked.
 
 ## When the user is vague

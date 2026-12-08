@@ -24,7 +24,7 @@ Growthify Media's AI copywriting department, running inside Claude.
 - **Finance compliance:** `skills/rulebook/references/compliance-finance.md` (the SEBI/Meta handover).
 - **Approved examples:** `skills/rulebook/references/examples/`. Add your best approved copy here; it's the biggest quality lever.
 - **Client memory:** one Google Doc per client, `<Client> | Agent Profile` (claims, language, compliance mode, lessons, winners, asset log).
-- **Delivery:** into the client's master Copy Assets doc (an empty tab named for the asset), or a new Google Doc if editing isn't possible.
+- **Delivery:** one Google Doc per client (`<Client> | Copy Assets`); every asset is added to it as a new tab.
 - The agent **never publishes or sends anything**. Humans review and approve.
 
 ## Updating

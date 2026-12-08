@@ -96,6 +96,15 @@ def main():
             for p in MEDICAL_RED:
                 if re.search(p, low):
                     findings.append((n, "RED", f"medical banned: /{p}/", line))
+    ctas = [re.sub(r"[^a-z0-9 ]", "", l.split(":", 1)[1].strip().lower()) for l in lines if re.match(r"^\s*\**cta\**\s*:", l, re.I)]
+    generic = {"register now", "reserve your seat", "join now", "book now", "register", "sign up now", "join the masterclass", "attend the masterclass"}
+    from collections import Counter
+    for cta, k in Counter(ctas).items():
+        if k > 2:
+            findings.append((0, "RED", f"CTA repeated {k} times: '{cta}' (max 2; each CTA must follow its own headline)", ""))
+    g = sum(1 for c in ctas if c in generic)
+    if g > 3:
+        findings.append((0, "RED", f"{g} generic CTAs like 'Register Now' (max 3 per batch)", ""))
     if reframes > 1:
         findings.append((0, "YELLOW", f"'not X, it's Y' reframe used {reframes} times (max 1 per asset)", ""))
     if excl > 1:

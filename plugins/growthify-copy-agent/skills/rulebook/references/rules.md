@@ -1,4 +1,4 @@
-# Growthify Media rulebook (v0.4.0)
+# Growthify Media rulebook (v0.4.1)
 
 The rulebook for every Growthify asset. It was built from Growthify's approved client work, its onboarding form, its research template, its finance compliance handover and the team's direct answers. Follow it exactly.
 
@@ -28,8 +28,8 @@ So every asset must be: **short, scannable, plain and human.** When in doubt, cu
 | Static ad headline | max 10 words |
 | Static ad supporting copy | max 2 sentences, 25 words total |
 | Meta primary text | 40 to 90 words, short lines |
-| Cold video script | 85 to 130 spoken words |
-| Retargeting script | 40 to 60 words |
+| Cold video script | 130 to 190 spoken words (includes coach intro + credibility) |
+| Retargeting script | 60 to 90 words |
 | Reminder email | 60 to 150 words |
 | Nurture email | 120 to 250 words |
 | WhatsApp message | 30 to 90 words |

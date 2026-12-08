@@ -7,7 +7,7 @@ description: >
   user says "check this copy", "review this", "is this compliant", "QC", "grade this", "will Meta reject
   this", "does this sound AI" or "proofread".
 metadata:
-  version: "0.4.0"
+  version: "0.4.1"
 ---
 
 # Copy Check
@@ -51,6 +51,8 @@ Treat its output as leads, not verdicts. Confirm each finding in context (e.g. "
 **6. Formatting (the reviewer's #2 complaint, YELLOW)**
 - Follows formatting-and-delivery.md §1: one H1, a header block, H2 per item, bold only on field labels, paragraphs of 1 to 3 lines, no leftover Markdown in the final doc, team notes at the end.
 - Matches the asset's format (fields, counts, CTA line, placeholders, subject A/B/C, send windows, template fields).
+- **Static ads:** every CTA follows its own headline. RED if the same CTA wording appears on more than 2 ads, or generic CTAs (Register Now, Reserve Your Seat, Join Now, Book Now) appear more than 3 times in a batch.
+- **Video scripts:** every cold script has a coach introduction and a credibility line, and the credibility form varies across the batch (video-scripts skill).
 
 **7. Diversity (ad batches, YELLOW)**
 - At least 3 personas, 3 awareness levels and 8 angles per 30; no angle more than 4 times.

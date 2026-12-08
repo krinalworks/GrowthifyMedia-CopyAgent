@@ -2,7 +2,7 @@
 Last updated: <date> · Updated by: <agent/person>
 
 ## 0. Links
-- Copy Assets master doc: <link>
+- Copy Assets doc (agent writes here): <link>   ← every asset is added here as a new tab
 - Onboarding form: <link>
 - Master Sheet: <link>
 - Research Draft tab: <link or "not yet">

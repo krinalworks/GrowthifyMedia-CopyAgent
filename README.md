@@ -54,7 +54,7 @@ Nothing is asked in both. Give the agent both links with "New client". It never 
 5. Draft within strict length limits
 6. **Cut 20% and humanise**: no em dashes, no AI words, read aloud
 7. **Check**: automatic linter + full copy check. No RED ever reaches the team
-8. Deliver as a properly formatted tab in the client's master doc (or a new Google Doc), log it, hand over for **internal review** → then client
+8. Deliver as a new, properly formatted tab in the client's one Copy Assets doc, log it, hand over for **internal review** → then client
 
 Built around the internal reviewer's three rejection reasons: **too complex / over-informed**, **badly formatted**, **AI-sounding**.
 
@@ -71,7 +71,7 @@ Every line follows this order of priority:
 
 One Google Doc per client: **`<Client> | Agent Profile`**. It holds the offer facts, claims (verified vs. client-stated), language, compliance mode, personas, **lessons**, **winners** and an **asset log**. The agent reads it before every job and updates it after.
 
-Finished copy goes into the client's master Copy Assets doc (into an empty tab named for the asset), or into a new Google Doc if it can't edit the master.
+Finished copy goes into the client's one Copy Assets doc, as a new tab per asset. The agent never creates a separate doc per asset.
 
 ---
 
@@ -108,4 +108,4 @@ plugins/growthify-copy-agent/
   agents/copy-checker.md               ← independent reviewer for big batches
 ```
 
-**Version:** 0.4.0 · Ready for pilot. Delivery to Google Docs (new tab + formatting, or new formatted doc) verified with live tests.
+**Version:** 0.4.1 · Ready for pilot. Delivery to Google Docs (new tab + formatting, or new formatted doc) verified with live tests.
