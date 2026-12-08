@@ -6,7 +6,7 @@ description: >
   "UGC scripts", "VSL script", "retargeting scripts", "30 scripts", or "talking head scripts"
   for a Growthify client.
 metadata:
-  version: "0.4.2"
+  version: "0.5.0"
 ---
 
 # Video Ad, VSL & Retargeting Scripts

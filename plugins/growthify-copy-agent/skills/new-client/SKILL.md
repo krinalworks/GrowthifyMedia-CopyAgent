@@ -6,7 +6,7 @@ description: >
   "onboard client", "set up <client>", "create client profile", "add a client", shares an onboarding
   form or master sheet link, or when any other Growthify skill finds no Agent Profile for the client.
 metadata:
-  version: "0.4.2"
+  version: "0.5.0"
 ---
 
 # New Client → Agent Profile

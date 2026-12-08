@@ -6,7 +6,7 @@ description: >
   Meta or Google ad text, video/VSL scripts, retargeting scripts, emails, WhatsApp messages, headlines,
   research drafts. Also triggers on "Growthify", "house rules", "client copy", "funnel pack".
 metadata:
-  version: "0.4.2"
+  version: "0.5.0"
 ---
 
 # Growthify rulebook: operating protocol
@@ -18,6 +18,7 @@ Growthify Media is an Indian performance-marketing agency for coaches and consul
 |---|---|
 | `rules.md` | Always, in full, before the first draft of a session |
 | `ai-tells.md` | Always, before writing and before checking |
+| `headlines.md` | Before any landing, opt-in, webinar, VSL or sales page (the first fold), and for ad headlines |
 | `formatting-and-delivery.md` | Before delivering anything |
 | `compliance-general.md` | Always |
 | `compliance-finance.md` | Trading, investing, wealth and finance clients (read in full) |

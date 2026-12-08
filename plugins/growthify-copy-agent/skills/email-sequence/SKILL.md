@@ -6,7 +6,7 @@ description: >
   sequence", "email ecosystem", "reminder emails", "nurture emails", "follow-up emails",
   "post-webinar emails" or "remarketing emails" for a Growthify client.
 metadata:
-  version: "0.4.2"
+  version: "0.5.0"
 ---
 
 # Email Ecosystem

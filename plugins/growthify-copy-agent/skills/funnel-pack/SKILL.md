@@ -7,7 +7,7 @@ description: >
   the user says "funnel pack", "full funnel", "build the funnel", "all assets for <client>",
   "new funnel for <client>" or "do everything for <client>".
 metadata:
-  version: "0.4.2"
+  version: "0.5.0"
 ---
 
 # Funnel Pack (autonomous end-to-end run)

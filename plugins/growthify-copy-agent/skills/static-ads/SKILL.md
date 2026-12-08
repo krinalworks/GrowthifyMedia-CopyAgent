@@ -6,7 +6,7 @@ description: >
   asks for "static ads", "image ad copy", "ad concepts", "30 ads", "ad headlines", "creative copy",
   or "Meta ad copy" for a Growthify client.
 metadata:
-  version: "0.4.2"
+  version: "0.5.0"
 ---
 
 # Static Image Ad Concepts
@@ -35,6 +35,7 @@ Visual note: (one line for the designer, compliant with the niche visual rules)
 Batch header (bold-label lines): Brand | Expert | Offer | Audience | Mechanism | Compliance line.
 
 ## Writing rules
+- Headline principles from `../rulebook/references/headlines.md` (specific, self-interest, open loop, audience words, statement by default) apply to image headlines too.
 - Headlines readable in under 2 seconds on a phone: max 10 words, short common words. Supporting copy max 25 words.
 - One idea per ad. If an ad needs two ideas, it is two ads.
 - Finance: apply rules.md §3.1 (no second-person losses, no implied outcomes, no certainty words, study verbs only). The Raajshekar example contains ads in the banned style; use it for format only.

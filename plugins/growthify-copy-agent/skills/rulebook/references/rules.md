@@ -1,4 +1,4 @@
-# Growthify Media rulebook (v0.4.2)
+# Growthify Media rulebook (v0.5.0)
 
 The rulebook for every Growthify asset. It was built from Growthify's approved client work, its onboarding form, its research template, its finance compliance handover and the team's direct answers. Follow it exactly.
 
