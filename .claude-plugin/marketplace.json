@@ -1,0 +1,15 @@
+{
+  "name": "growthify-media",
+  "owner": {
+    "name": "Growthify Media"
+  },
+  "plugins": [
+    {
+      "name": "growthify-copy-agent",
+      "source": "./plugins/growthify-copy-agent",
+      "description": "Growthify Media's AI copywriting department.",
+      "version": "0.1.0"
+    }
+  ],
+  "description": "Growthify Media internal plugins"
+}
