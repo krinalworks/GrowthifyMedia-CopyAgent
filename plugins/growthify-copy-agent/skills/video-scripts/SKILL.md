@@ -6,34 +6,34 @@ description: >
   "UGC scripts", "VSL script", "retargeting scripts", "30 scripts", or "talking head scripts"
   for a Growthify client.
 metadata:
-  version: "0.1.0"
+  version: "0.3.0"
 ---
 
 # Video Ad, VSL & Retargeting Scripts
 
-Load `house-doctrine`, the Agent Profile (Lessons, Winners) and the Research Draft. Read `../house-doctrine/references/examples/video-scripts.md` (persona-led V2 format plus retargeting).
+Follow the `house-doctrine` 8-step workflow. Load the Agent Profile (Lessons, Winners) and the Research Draft. Read `../house-doctrine/references/examples/video-scripts.md` (persona-led V2 format plus retargeting).
 
 ## Types and default counts
 | Type | Count (funnel pack) | Length | Purpose |
 |---|---|---|---|
-| Cold video ads | 30 | 85–130 spoken words (~35–55 sec) | Registrations |
-| Retargeting (registered leads) | 5 | 40–60 words | Show-up |
-| VSL | 1 on request | 8–20 min | Sell directly |
+| Cold video ads | 30 | 85 to 130 spoken words (~35 to 55 sec) | Registrations |
+| Retargeting (registered leads) | 5 | 40 to 60 words | Show-up |
+| VSL | 1 on request | 8 to 20 min | Sell directly |
 
 ## Plan first: personas and the diversity grid
-Start the doc with **PART 1: THE PERSONAS** (2–4 personas from the Research Draft: who · the moment · says vs. feels · deepest pain via the so-what chain · awareness level · what the ad must do). Then plan the batch the same way as `static-ads` (at least 3 personas, 3 awareness levels and 8 angles; no repeated hook ideas). Vary the format too: talking head, story, list, direct challenge, myth-bust, founder story, day-in-the-life, Q&A.
+Start the doc with **PART 1: THE PERSONAS** (2 to 4 personas from the Research Draft: who · the moment · says vs. feels · deepest pain via the so-what chain · awareness level · what the ad must do). Then plan the batch the same way as `static-ads` (at least 3 personas, 3 awareness levels and 8 angles; no repeated hook ideas). Vary the format too: talking head, story, list, direct challenge, myth-bust, founder story, day-in-the-life, Q&A.
 
 ## Script format
 ```
 SCRIPT 01: <Title>
-Persona: <A> · Awareness: <level> · Hook type: <type> · Pain: <one line> · CTA type: <type>
+Persona: <A> | Awareness: <level> | Hook type: <type> | Pain: <one line> | CTA type: <type>
 Exact Spoken Script:
 <line>
 <line>
 …
 <fixed CTA line from profile>
 ```
-- Structure: **Hook (first 1–2 lines, under 3 seconds) → Story/problem → Reframe → Mechanism → Offer (format · duration · price) → CTA.**
+- Structure: **Hook (first 1 to 2 lines, under 3 seconds) → Story/problem → Reframe → Mechanism → Offer (format · duration · price) → CTA.**
 - Write for the ear: short lines, one breath each. Numbers in words ("ninety nine rupees"). No stage directions inside the spoken text.
 - Spoken by the coach in first person unless the user says UGC/creator.
 - End with the client's fixed CTA line exactly (e.g. "Click on the link below and register for the webinar.").

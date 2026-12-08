@@ -2,17 +2,17 @@
 name: funnel-pack
 description: >
   Runs the full Growthify Media funnel build for a client from start to finish: research, strategy,
-  landing page, headline bank, 30 static ads, 30 video scripts, 5 retargeting scripts, 20 emails,
+  landing page, headline bank, 30 static ads, 30 video scripts, 5 retargeting scripts, Meta ad text, 20 emails,
   WhatsApp community sequence and WABA templates, each self-checked. This skill should be used when
   the user says "funnel pack", "full funnel", "build the funnel", "all assets for <client>",
   "new funnel for <client>" or "do everything for <client>".
 metadata:
-  version: "0.1.0"
+  version: "0.3.0"
 ---
 
 # Funnel Pack (autonomous end-to-end run)
 
-Load `house-doctrine` first.
+Follow the `house-doctrine` 8-step workflow.
 
 ## Run order
 | Step | Skill | Output tab | Gate |
@@ -23,6 +23,7 @@ Load `house-doctrine` first.
 | 3 | `landing-page` (+ headline bank) | LP Copy | |
 | 4 | `static-ads` (30) | Static Ads | |
 | 5 | `video-scripts` (30 + 5 retargeting) | Video Ad Scripts / Retargeting | |
+| 5b | `ad-text` (10 Meta primary text sets, paired with the creatives) | Meta Ad Text | |
 | 6 | `email-sequence` (20) | Email Ecosystem | |
 | 7 | `whatsapp-sequence` (community + WABA) | WhatsApp Community / WA 1-1 | |
 | 8 | Final cross-asset check | NOTES FOR THE TEAM | |

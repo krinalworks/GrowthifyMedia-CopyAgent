@@ -6,19 +6,20 @@ description: >
   This skill should be used when the user says "weekly ads", "this week's ads", "weekly headlines",
   "weekly scripts", "new ad batch", "refresh creatives" or "ads for <client> this week".
 metadata:
-  version: "0.1.0"
+  version: "0.3.0"
 ---
 
 # Weekly Ad Batch
 
-Load `house-doctrine`, the Agent Profile (**Winners, Lessons and Asset Log are essential here**) and the Research Draft.
+Follow the `house-doctrine` 8-step workflow. Load the Agent Profile (**Winners, Lessons and Asset Log are essential here**) and the Research Draft.
 
 ## Default batch (adjust if the user specifies)
 - **10 static ad concepts** (static-ads format)
 - **5 video ad scripts** (video-scripts format)
+- Optional: **5 Meta ad text sets** (`ad-text`) paired with the new creatives, if the user asks
 
 ## Step 1: Review what came before
-- Read the last 2–4 weeks of ads from the Asset Log links. List the hook ideas already used.
+- Read the last 2 to 4 weeks of ads from the Asset Log links. List the hook ideas already used.
 - Read Winners. If none are marked, ask the user once: "Which ads/hooks did best last week?" If there's no answer, continue and note it.
 - Read Lessons (feedback) and apply every one.
 
@@ -26,12 +27,12 @@ Load `house-doctrine`, the Agent Profile (**Winners, Lessons and Asset Log are e
 - **~70% iterate:** new executions of winning *angles*, with a new hook idea, a new persona or a new format (not rewordings; Andromeda merges look-alikes).
 - **~30% explore:** brand-new concepts from unused Research Draft items (an untested pain, a search query, an alternative solution, an objection) or a new awareness level.
 - Never repeat a hook idea used in the last 4 weeks.
-- Write the plan table first: # · iterate/explore · source (which winner or research item) · persona · awareness · angle · format.
+- Write the plan table first (internal): # | iterate/explore | source (which winner or research item) | persona | awareness | angle | format.
 
 ## Step 3: Write, check, deliver
 - Write per the static-ads and video-scripts rules.
 - Run `copy-check` (diversity checks are mandatory here, including against previous weeks).
-- Deliver to a tab named `Weekly Ads – <YYYY>-W<week>` (or the fallback doc).
+- Deliver to a tab named `Weekly Ads | <YYYY>-W<week>` (or the fallback doc).
 - Team notes: what each new ad tests, which 5 to launch first, and a reminder to mark winners in the profile (section 9) before next week.
 - Log it in the Asset Log.
 

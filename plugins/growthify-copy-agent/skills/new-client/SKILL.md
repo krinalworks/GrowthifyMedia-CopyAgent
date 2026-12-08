@@ -6,12 +6,12 @@ description: >
   "onboard client", "set up <client>", "create client profile", "add a client", shares an onboarding
   form link, or when any other Growthify skill finds no Agent Profile for the client.
 metadata:
-  version: "0.1.0"
+  version: "0.3.0"
 ---
 
 # New Client → Agent Profile
 
-Load the `house-doctrine` skill first.
+Load the `house-doctrine` skill first (doctrine.md, compliance routing in §3, formatting-and-delivery.md).
 
 ## Goal
 Produce one Google Doc, `<Client Name> | Agent Profile`, following `references/client-profile-template.md` exactly. Every other skill reads it. It is the client's memory.
@@ -24,7 +24,7 @@ Ask the user once, in a single message, for whatever is missing from this list:
 4. Recording/replay? Live Q&A? Refund policy? Bonuses? What's pitched on the final day?
 5. Language (English / Hindi / Hinglish).
 6. For finance clients: SEBI-registered (with Reg. No.) or not?
-7. 3–5 competitors or creators the audience follows.
+7. 3 to 5 competitors or creators the audience follows.
 8. Anything from the onboarding call that isn't in the form.
 
 If the user doesn't know an answer, record it as `UNKNOWN`. Don't block on it; it becomes `[INFORMATION REQUIRED]` in copy.
@@ -40,13 +40,13 @@ List every credential, number, result, testimonial and story in the Claims & Pro
 For finance clients claiming SEBI registration: check the SEBI intermediaries register by web search if possible and note the result.
 
 ## Step 4: Set compliance mode and language
-Choose exactly one compliance mode (see the template). If it's unclear, ask. Never default a finance client to Mode 1.
+Choose exactly one compliance mode (see the template). Only finance and medical/health clients need special modules; every other niche is `General`. If it's unclear, ask. Never default a finance client to Mode 1.
 
 ## Step 5: Flag gaps and contradictions
 Fill section 11 (Open questions for the client) with every `UNKNOWN`, vague answer ("not sure", blanks) or contradiction. Common ones: no recording/Q&A status, no refund policy, no testimonial permissions, a story without specifics.
 
 ## Step 6: Save and report
-1. Create the profile doc in Drive (same folder as the master doc if possible). Use simple formatting: H1 title, H2 sections.
+1. Create the profile doc with **Method B** in formatting-and-delivery.md (HTML → Google Doc via the Drive `create_file` tool, `contentMimeType: text/html`), in the same folder as the master doc if known. H1 title, H2 per section, tables as real tables. Because the agent creates this doc, it can always edit it later.
 2. Reply to the user with the profile link, the compliance mode and language chosen, the open questions (numbered, ready to forward to the client), and a recommended next step (usually `research`).
 
 ## Rules

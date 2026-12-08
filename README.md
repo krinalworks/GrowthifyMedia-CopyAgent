@@ -16,7 +16,8 @@ It researches, writes and checks funnel copy for our clients (landing pages, Met
 | **"Funnel pack for <client>"** | Full funnel: research → landing page + headline bank → 30 static ads → 30 video + 5 retargeting scripts → 20 emails → WhatsApp community + 1-1 templates. Everything self-checked, with offer details matched across all assets |
 | **"Weekly ads for <client>"** | 10 static ads + 5 video scripts: ~70% new versions of winners, ~30% new concepts. No hook repeated from the last 4 weeks |
 | **"Monthly LP for <client>"** | A new landing page version testing a different angle, plus 5 headlines |
-| **"Emails / WhatsApp / video scripts / static ads for <client>"** | Just that asset |
+| **"Meta ad text for <client>"** / **"Google Ads for <client>"** | Primary text, headlines and descriptions paired with the creatives / RSA headlines (30 chars), descriptions (90 chars), sitelinks, callouts, keyword ideas |
+| **"Emails / WhatsApp / video scripts / static ads for <client>"** | Just that asset (WhatsApp includes a post-webinar follow-up mode) |
 | **"Check this copy"** (paste it) | Grades it Green / Yellow / Red for truth, compliance, simplicity, AI-sounding phrases and ad diversity, with a rewritten line for every problem |
 | **"Feedback for <client>: …"** / **"These ads won: …"** | Saves lessons and winners so the next drafts improve |
 
@@ -35,6 +36,19 @@ It researches, writes and checks funnel copy for our clients (landing pages, Met
 4. Optional: enable **Claude in Chrome** / browser use so the agent can read the Meta Ad Library and Google search suggestions.
 
 ---
+
+## How every job runs (8 steps)
+
+1. Load the client's Agent Profile (facts, language, compliance mode, lessons, winners)
+2. Load the rules (house doctrine, AI-tells list, compliance for the niche, Hinglish guide)
+3. Load the Research Draft
+4. Plan (personas, awareness levels, angles, format)
+5. Draft within strict length limits
+6. **Cut 20% and humanise**: no em dashes, no AI words, read aloud
+7. **Check**: automatic linter + full copy check. No RED ever reaches the team
+8. Deliver as a properly formatted tab in the client's master doc (or a new Google Doc), log it, hand over for **internal review** → then client
+
+Built around the internal reviewer's three rejection reasons: **too complex / over-informed**, **badly formatted**, **AI-sounding**.
 
 ## How it thinks
 
@@ -57,7 +71,12 @@ Finished copy goes into the client's master Copy Assets doc (into an empty tab n
 
 | To change… | Edit this file |
 |---|---|
-| House rules, formats, research template, frameworks | [`doctrine.md`](plugins/growthify-copy-agent/skills/house-doctrine/references/doctrine.md) |
+| House rules, length limits, formats, frameworks | [`doctrine.md`](plugins/growthify-copy-agent/skills/house-doctrine/references/doctrine.md) |
+| Banned AI words, dashes and patterns | [`ai-tells.md`](plugins/growthify-copy-agent/skills/house-doctrine/references/ai-tells.md) |
+| Compliance for every client | [`compliance-general.md`](plugins/growthify-copy-agent/skills/house-doctrine/references/compliance-general.md) |
+| Medical / health compliance | [`compliance-medical.md`](plugins/growthify-copy-agent/skills/house-doctrine/references/compliance-medical.md) |
+| Hindi / Hinglish style | [`hinglish-style.md`](plugins/growthify-copy-agent/skills/house-doctrine/references/hinglish-style.md) |
+| Doc formatting and delivery | [`formatting-and-delivery.md`](plugins/growthify-copy-agent/skills/house-doctrine/references/formatting-and-delivery.md) |
 | Finance / SEBI / Meta compliance | [`compliance-finance.md`](plugins/growthify-copy-agent/skills/house-doctrine/references/compliance-finance.md) |
 | Approved example copy (the biggest quality lever) | [`examples/`](plugins/growthify-copy-agent/skills/house-doctrine/references/examples/) |
 | The client profile template | [`client-profile-template.md`](plugins/growthify-copy-agent/skills/new-client/references/client-profile-template.md) |
@@ -73,12 +92,12 @@ After editing, bump `version` in [`plugin.json`](plugins/growthify-copy-agent/.c
 .claude-plugin/marketplace.json        ← lets Claude install from this repo
 plugins/growthify-copy-agent/
   skills/
-    house-doctrine/                    ← rulebook, compliance, approved examples
+    house-doctrine/                    ← rulebook, compliance, AI-tells, examples, scripts (linter, Docs formatter)
     new-client/  research/  funnel-pack/
-    landing-page/  static-ads/  video-scripts/
+    landing-page/  static-ads/  video-scripts/  ad-text/
     email-sequence/  whatsapp-sequence/  weekly-ads/
     copy-check/  feedback/
   agents/copy-checker.md               ← independent reviewer for big batches
 ```
 
-**Version:** 0.2.0 · Pilot stage. Not yet tested on a live client.
+**Version:** 0.3.0 · Ready for pilot. Delivery to Google Docs (new tab + formatting, or new formatted doc) verified with live tests.

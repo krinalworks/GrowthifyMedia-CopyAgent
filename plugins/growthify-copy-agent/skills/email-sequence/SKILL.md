@@ -6,12 +6,12 @@ description: >
   sequence", "email ecosystem", "reminder emails", "nurture emails", "follow-up emails",
   "post-webinar emails" or "remarketing emails" for a Growthify client.
 metadata:
-  version: "0.1.0"
+  version: "0.3.0"
 ---
 
 # Email Ecosystem
 
-Load `house-doctrine`, the Agent Profile and the Research Draft. Read `../house-doctrine/references/examples/emails-raajshekar.md`.
+Follow the `house-doctrine` 8-step workflow. Load the Agent Profile and the Research Draft. Read `../house-doctrine/references/examples/emails-raajshekar.md`.
 
 ## Standard webinar ecosystem: 20 emails
 Header block: Coach · Offer · Language · Structure · Placeholders.
@@ -41,7 +41,7 @@ Hi {{FIRST_NAME}},
 ```
 
 ## Writing rules
-- One idea per email. 60–200 words for reminders, 120–300 for nurture.
+- One idea per email. 60 to 200 words for reminders, 120 to 300 for nurture.
 - Subject lines: plain, curious, lowercase-friendly; no clickbait, no fake "Re:".
 - Each attendance push gives a **different true reason**. Never write "don't miss this" twice.
 - No invented replay, Q&A, bonuses or scarcity. Unknowns become `[INFORMATION REQUIRED]` in the team notes, not in the email.

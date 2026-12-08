@@ -549,7 +549,7 @@ Button: URL → Join participant group → {{WHATSAPP\_COMMUNITY\_LINK}}
 
 WA Reminder (1-1) 
 
-Telemedicine Setup Masterclass — WhatsApp Reminder Messages
+Telemedicine Setup Masterclass: WhatsApp Reminder Messages
 
 -----
 

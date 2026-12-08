@@ -6,13 +6,13 @@ Last updated: <date> · Updated by: <agent/person>
 - Onboarding form: <link>
 - Research Draft tab: <link or "not yet">
 - Website / LP URL(s):
-- Competitors (3–5) / people the audience follows:
+- Competitors (3 to 5) / people the audience follows:
 
 ## 1. Basics
 - Coach / brand name (exact spelling):
 - Registered entity name (if different):
 - Niche:
-- **Compliance mode:** General | Finance Mode 1 (SEBI-registered RA/IA, Reg. No. ___) | Finance Mode 2 (unregistered educator) | Medical | Other: ___
+- **Compliance mode:** General (all other niches) | Finance Mode 1 (SEBI-registered RA/IA, Reg. No. ___) | Finance Mode 2 (unregistered educator) | Medical / Health
 - **Language:** English | Hindi | Hinglish (Roman / Devanagari) · notes:
 - Tone (onboarding Q15):
 - Fixed CTA line for video scripts:
